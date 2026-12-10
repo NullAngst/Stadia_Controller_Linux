@@ -1,0 +1,6 @@
+# Runtime dependencies. Unpinned on purpose: maintenance.md covers checking them.
+spsdk
+pyusb
+libusb-package
+evdev
+PyQt6

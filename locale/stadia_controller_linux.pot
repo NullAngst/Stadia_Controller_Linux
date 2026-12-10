@@ -1,0 +1,726 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the stadia_controller_linux package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"POT-Creation-Date: 2026-12-09 22:13-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/stadia_controller_linux/core/bt_pairing.py:35
+#, python-brace-format
+msgid "Not a Bluetooth address: {mac}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/bt_pairing.py:48
+#: src/stadia_controller_linux/core/kernel_support.py:34
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr ""
+
+#: src/stadia_controller_linux/core/bt_pairing.py:69
+#, python-brace-format
+msgid "Pairing failed: {reason}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/bt_pairing.py:72
+#, python-brace-format
+msgid "Trusting the controller failed: {reason}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/bt_pairing.py:75
+#, python-brace-format
+msgid "Paired, but connecting failed: {reason}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/bt_pairing.py:82
+#, python-brace-format
+msgid "Forgetting the controller failed: {reason}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/controller_info.py:42
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr ""
+
+#: src/stadia_controller_linux/core/controller_info.py:46
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr ""
+
+#: src/stadia_controller_linux/core/controller_info.py:57
+#: src/stadia_controller_linux/core/controller_info.py:76
+#, python-brace-format
+msgid "Could not read the controller: {error}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/firmware_catalog.py:89
+#, python-brace-format
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr ""
+
+#: src/stadia_controller_linux/core/firmware_catalog.py:92
+#, python-brace-format
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr ""
+
+#: src/stadia_controller_linux/core/flash_detect.py:60
+#, python-brace-format
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr ""
+
+#: src/stadia_controller_linux/core/flashloader_session.py:23
+#, python-brace-format
+msgid "The flashloader refused {what}: {status}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/flashloader_session.py:32
+#, python-brace-format
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/flashloader_session.py:37
+#, python-brace-format
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr ""
+
+#: src/stadia_controller_linux/core/flashloader_session.py:90
+#, python-brace-format
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/flashloader_session.py:91
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr ""
+
+#: src/stadia_controller_linux/core/image_info.py:47
+#: src/stadia_controller_linux/jobs/flash_job.py:84
+msgid "The firmware image is not one this tool can write."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:19
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:20
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:36
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:39
+msgid "No Bluetooth adapter found."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:41
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr ""
+
+#: src/stadia_controller_linux/core/kernel_support.py:42
+#, python-brace-format
+msgid "Bluetooth is ready ({version})."
+msgstr ""
+
+#: src/stadia_controller_linux/core/mcu_detect.py:15
+#, python-brace-format
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr ""
+
+#: src/stadia_controller_linux/core/permissions_check.py:49
+msgid "No controller plugged in. Plug it in to test access."
+msgstr ""
+
+#: src/stadia_controller_linux/core/permissions_check.py:55
+#, python-brace-format
+msgid "Can open {device} at {path}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/permissions_check.py:58
+#, python-brace-format
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr ""
+
+#: src/stadia_controller_linux/core/sdp_stage.py:25
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr ""
+
+#: src/stadia_controller_linux/core/sdp_stage.py:30
+#, python-brace-format
+msgid "Could not open the unlocked controller: {error}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/sdp_stage.py:36
+#, python-brace-format
+msgid "Sending the flashloader failed: {error}"
+msgstr ""
+
+#: src/stadia_controller_linux/core/serial_rules.py:26
+#, python-brace-format
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr ""
+
+#: src/stadia_controller_linux/core/usb_scan.py:41
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr ""
+
+#: src/stadia_controller_linux/core/usb_scan.py:57
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:30
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:32
+#, python-brace-format
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:34
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:38
+msgid "The controller went away. Plug it in again."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:45
+#, python-brace-format
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:48
+#, python-brace-format
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/check_job.py:50
+msgid "Ready. Go on to unlock the controller."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:43
+msgid "Nothing was changed. Unplug and start over."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:44
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:45
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:46
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:47
+#, python-brace-format
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:48
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:133
+msgid "The controller did not come back within 15 seconds."
+msgstr ""
+
+#: src/stadia_controller_linux/jobs/flash_job.py:136
+msgid "The build did not change."
+msgstr ""
+
+#: src/stadia_controller_linux/themes/theme_loader.py:30
+msgid "Light"
+msgstr ""
+
+#: src/stadia_controller_linux/themes/theme_loader.py:31
+msgid "Dark"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:20
+msgid "Welcome"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:21
+msgid "Setup"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:22
+msgid "Check"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:23
+msgid "Unlock"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:24
+msgid "Flash"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:25
+#: src/stadia_controller_linux/ui/page_done.py:9
+msgid "Done"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:26
+#: src/stadia_controller_linux/ui/page_pair.py:29
+#: src/stadia_controller_linux/ui/page_welcome.py:17
+msgid "Pair"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:27
+msgid "Test"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:28
+#: src/stadia_controller_linux/ui/page_log.py:11
+msgid "Log"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:29
+#: src/stadia_controller_linux/ui/page_settings.py:17
+msgid "Settings"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:72
+msgid "Firmware is being written. Wait until it finishes."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/main_window.py:72
+msgid "Still writing"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/manual_commands_dialog.py:11
+msgid "Run these commands"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/manual_commands_dialog.py:14
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/manual_commands_dialog.py:21
+#: src/stadia_controller_linux/ui/page_log.py:21
+msgid "Copy"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:13
+msgid "Check the controller"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:15
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:22
+msgid "Serial"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:23
+msgid "Mode"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:24
+msgid "Firmware build"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:25
+msgid "Battery"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:26
+msgid "Firmware image"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:34
+msgid "Check controller"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:35
+msgid "Go to Pair"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:37
+#: src/stadia_controller_linux/ui/page_setup.py:73
+#: src/stadia_controller_linux/ui/page_unlock.py:34
+msgid "Next"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:44
+msgid "Checking..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:55
+msgid "Bluetooth mode"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:55
+msgid "Wi-Fi mode"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:58
+msgid "Early hardware (DVT)"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_check.py:58
+msgid "Retail (PVT)"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:11
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:12
+msgid "Flash another controller"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:13
+msgid "Pair now"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:18
+msgid "No controller has been flashed in this session yet."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:20
+#, python-brace-format
+msgid "Bluetooth mode, build {build}."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_done.py:22
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:19
+msgid "Load flashloader"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:20
+msgid "Detect chip"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:21
+msgid "Erase"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:22
+msgid "Write"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:23
+msgid "Restart"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:24
+msgid "Confirm"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:30
+msgid "Write Bluetooth firmware"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:32
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:69
+#: src/stadia_controller_linux/ui/page_test.py:40
+#: src/stadia_controller_linux/ui/page_welcome.py:18
+msgid "Start"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:73
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:76
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:82
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_flash.py:134
+msgid "Try again"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_log.py:13
+#, python-brace-format
+msgid "Log file: {path}"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_log.py:13
+msgid "The log is kept in memory only."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_log.py:22
+msgid "Save..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_log.py:25
+msgid "Save log"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:15
+msgid "Pair over Bluetooth"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:18
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:18
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:27
+msgid "Scan"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:28
+msgid "Forget"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:43
+msgid "Scanning for 10 seconds..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:44
+msgid "Pairing..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:45
+msgid "Forgetting..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:58
+msgid "connected"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:58
+msgid "paired"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:71
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_pair.py:73
+msgid "Paired and connected. The light should turn solid white."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:30
+msgid "Language"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:31
+msgid "Restart the app to apply the language."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:38
+msgid "Theme"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:43
+msgid "Choose..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:45
+msgid "Use default"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:50
+#: src/stadia_controller_linux/ui/page_settings.py:67
+msgid "Firmware folder"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:53
+msgid "Skip the Check step"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:57
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:58
+#, python-brace-format
+msgid "Version {version}"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_settings.py:77
+#, python-brace-format
+msgid "Default: {path}"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:51
+msgid "Set up this computer"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:57
+msgid "Firmware files"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:58
+msgid "Download firmware"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:59
+msgid "Device access rules"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:60
+msgid "Show rule text"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:61
+msgid "Remove rules"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:62
+msgid "Install rules"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:67
+msgid "Controller access"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:68
+msgid "Rumble and Bluetooth"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:72
+msgid "Check again"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:84
+#, python-brace-format
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:87
+msgid "All firmware files are downloaded and verified."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:93
+msgid "Downloading..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:104
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:128
+msgid "Access rules are installed."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:130
+msgid "Access rules are installed but out of date. Install them again."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_setup.py:132
+msgid "Access rules are not installed. Flashing needs them."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:21
+msgid "Test input"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:25
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:36
+msgid "Rumble"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:38
+msgid "Stop"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:48
+#, python-brace-format
+msgid "Lost the controller: {reason}"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:63
+msgid "No Stadia controller input device found."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:65
+msgid "Reading input."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_test.py:65
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:18
+msgid "Unlock the controller"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:20
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:20
+msgid "Unplug the controller"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:22
+msgid "Hold Menu while plugging in"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:22
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:24
+msgid "Press Menu + Assistant + A + Y together"
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:24
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:54
+msgid "Unlocked. The controller is ready to flash."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:56
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:58
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_unlock.py:60
+msgid "Waiting for the unlocked controller..."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_welcome.py:10
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_welcome.py:11
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_welcome.py:13
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr ""
+
+#: src/stadia_controller_linux/ui/page_welcome.py:16
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr ""

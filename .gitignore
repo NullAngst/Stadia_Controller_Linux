@@ -1,0 +1,7 @@
+dist/
+src/stadia_controller_linux/locale/
+__pycache__/
+*.egg-info/
+build/
+.pytest_cache/
+.ruff_cache/

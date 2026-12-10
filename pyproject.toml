@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stadia_controller_linux"
+dynamic = ["version", "dependencies"]
+description = "Flash a Stadia controller to Bluetooth mode and set it up on Linux."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.10"
+
+[project.scripts]
+stadia_controller_linux = "stadia_controller_linux.app:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "stadia_controller_linux.__version__" }
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stadia_controller_linux = ["firmware/firmware.sha256", "themes/*.qss", "locale/*/LC_MESSAGES/*.mo"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]  # translatable strings stay on one line for xgettext
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

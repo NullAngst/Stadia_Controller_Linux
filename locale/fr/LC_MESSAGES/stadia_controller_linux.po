@@ -1,0 +1,512 @@
+# French translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Ce n'est pas une adresse Bluetooth : {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "BlueZ (bluetoothctl) n'est pas installé. Il est nécessaire pour l'appairage."
+
+msgid "Pairing failed: {reason}"
+msgstr "Échec de l'appairage : {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "Impossible de marquer la manette comme fiable : {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Appairée, mais la connexion a échoué : {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "Impossible d'oublier la manette : {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "La manette n'a pas d'interface constructeur. Est-ce bien une manette Stadia ?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Pas l'autorisation d'ouvrir la manette. Installez les règles udev sur la page Préparation."
+
+msgid "Could not read the controller: {error}"
+msgstr "Impossible de lire la manette : {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "Le fichier de firmware {name} est absent. Téléchargez-le sur la page Préparation."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "Le fichier de firmware {name} ne correspond pas à son empreinte connue. Téléchargez-le de nouveau."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Cet outil ne connaît pas cette manette (flash 0x{value:04X}). Rien n'a été écrit."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "Le flashloader a refusé {what} : {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "Le flashloader a cessé de répondre pendant {what} : {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "Le flashloader n'a renvoyé aucune donnée pour 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "Le flashloader est apparu mais n'a pas pu être ouvert : {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "Le flashloader n'est pas apparu. Débranchez, puis refaites les étapes de déverrouillage."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Cet outil ne peut pas écrire cette image de firmware."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "Le pilote de vibration hid-google-stadiaff est disponible."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "Pilote de vibration hid-google-stadiaff introuvable. Les boutons et les sticks fonctionnent quand même."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "Le service Bluetooth n'est pas lancé. Démarrez-le pour l'appairage."
+
+msgid "No Bluetooth adapter found."
+msgstr "Aucun adaptateur Bluetooth trouvé."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "L'adaptateur Bluetooth est éteint. L'appairage l'allumera."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "Bluetooth est prêt ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Cet outil ne connaît pas cette manette (MCU 0x{value:08X}). Rien n'a été écrit."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Aucune manette branchée. Branchez-la pour tester l'accès."
+
+msgid "Can open {device} at {path}"
+msgstr "{device} peut être ouvert sur {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "Pas d'autorisation sur {path} ({device}). Installez les règles udev."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "La manette déverrouillée n'est plus là. Débranchez et refaites les étapes de déverrouillage."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "Impossible d'ouvrir la manette déverrouillée : {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "Échec de l'envoi du flashloader : {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Les manettes dont le numéro de série commence par {prefix} ne peuvent pas être flashées. L'outil de Google les refusait aussi."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "libusb est absent, les périphériques USB ne peuvent donc pas être listés."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Plus d'une manette est branchée. Débranchez-les toutes sauf une."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Aucune manette trouvée. Branchez-la avec un câble USB de données."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "La manette est dans un mode que cet outil n'utilise pas ({device}). Débranchez-la et rebranchez-la normalement."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "La manette est déjà déverrouillée. Débranchez-la et rebranchez-la normalement pour la vérifier."
+
+msgid "The controller went away. Plug it in again."
+msgstr "La manette a disparu. Rebranchez-la."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Déjà en mode Bluetooth, build {build}. Passez à Appairer."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "La batterie est à {percent}%. Chargez-la d'abord à 10% au moins ; depuis vide, cela prend jusqu'à 30 minutes."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Prêt. Passez au déverrouillage de la manette."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Rien n'a été modifié. Débranchez et recommencez."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Rien n'a été modifié. Débranchez, puis refaites les étapes de déverrouillage."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Rien n'a été écrit en flash. Débranchez, puis refaites les étapes de déverrouillage."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "L'écriture s'est arrêtée en cours de route. Refaites les étapes de déverrouillage et flashez de nouveau."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "La manette est revenue avec le build {build}. Lancez Vérifier, puis réessayez."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Débranchez, maintenez Stadia 10 secondes, rebranchez, puis appuyez sur Vérifier."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "La manette n'est pas revenue dans les 15 secondes."
+
+msgid "The build did not change."
+msgstr "Le build n'a pas changé."
+
+msgid "Light"
+msgstr "Clair"
+
+msgid "Dark"
+msgstr "Sombre"
+
+msgid "Welcome"
+msgstr "Accueil"
+
+msgid "Setup"
+msgstr "Préparation"
+
+msgid "Check"
+msgstr "Vérifier"
+
+msgid "Unlock"
+msgstr "Déverrouiller"
+
+msgid "Flash"
+msgstr "Flasher"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Pair"
+msgstr "Appairer"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Log"
+msgstr "Journal"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "Le firmware est en cours d'écriture. Attendez la fin."
+
+msgid "Still writing"
+msgstr "Écriture en cours"
+
+msgid "Run these commands"
+msgstr "Exécutez ces commandes"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Impossible d'obtenir les droits d'administrateur ici. Exécutez ces commandes dans un terminal, puis appuyez sur Vérifier à nouveau."
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Check the controller"
+msgstr "Vérifier la manette"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Branchez la manette normalement avec un câble USB de données, puis appuyez sur Vérifier la manette."
+
+msgid "Serial"
+msgstr "Numéro de série"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Firmware build"
+msgstr "Build du firmware"
+
+msgid "Battery"
+msgstr "Batterie"
+
+msgid "Firmware image"
+msgstr "Image du firmware"
+
+msgid "Check controller"
+msgstr "Vérifier la manette"
+
+msgid "Go to Pair"
+msgstr "Aller à Appairer"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Checking..."
+msgstr "Vérification..."
+
+msgid "Bluetooth mode"
+msgstr "Mode Bluetooth"
+
+msgid "Wi-Fi mode"
+msgstr "Mode Wi-Fi"
+
+msgid "Early hardware (DVT)"
+msgstr "Matériel préliminaire (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Commerciale (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Ensuite, appairez-la en Bluetooth, ou branchez une autre manette et flashez-la aussi."
+
+msgid "Flash another controller"
+msgstr "Flasher une autre manette"
+
+msgid "Pair now"
+msgstr "Appairer maintenant"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Aucune manette n'a encore été flashée pendant cette session."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Mode Bluetooth, build {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashée. Branchez la manette normalement et lancez Vérifier pour confirmer le build."
+
+msgid "Load flashloader"
+msgstr "Charger le flashloader"
+
+msgid "Detect chip"
+msgstr "Détecter la puce"
+
+msgid "Erase"
+msgstr "Effacer"
+
+msgid "Write"
+msgstr "Écrire"
+
+msgid "Restart"
+msgstr "Redémarrer"
+
+msgid "Confirm"
+msgstr "Confirmer"
+
+msgid "Write Bluetooth firmware"
+msgstr "Écrire le firmware Bluetooth"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "NE DÉBRANCHEZ PAS LA MANETTE AVANT LA FIN."
+
+msgid "Start"
+msgstr "Démarrer"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Des fichiers de firmware sont absents. Téléchargez-les sur la page Préparation."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Lancez d'abord Vérifier. (Les Paramètres permettent de l'ignorer, à vos risques.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "La manette n'est pas encore déverrouillée. Suivez les étapes de Déverrouiller."
+
+msgid "Try again"
+msgstr "Réessayer"
+
+msgid "Log file: {path}"
+msgstr "Fichier journal : {path}"
+
+msgid "The log is kept in memory only."
+msgstr "Le journal est conservé en mémoire uniquement."
+
+msgid "Save..."
+msgstr "Enregistrer..."
+
+msgid "Save log"
+msgstr "Enregistrer le journal"
+
+msgid "Pair over Bluetooth"
+msgstr "Appairer en Bluetooth"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Maintenez Y + Stadia pendant 2 secondes"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "Le voyant clignote en orange quand la manette est prête à être appairée. Appuyez ensuite sur Rechercher."
+
+msgid "Scan"
+msgstr "Rechercher"
+
+msgid "Forget"
+msgstr "Oublier"
+
+msgid "Scanning for 10 seconds..."
+msgstr "Recherche pendant 10 secondes..."
+
+msgid "Pairing..."
+msgstr "Appairage..."
+
+msgid "Forgetting..."
+msgstr "Suppression..."
+
+msgid "connected"
+msgstr "connectée"
+
+msgid "paired"
+msgstr "appairée"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Aucune manette Stadia trouvée. Vérifiez que le voyant clignote en orange et relancez la recherche."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Appairée et connectée. Le voyant devrait rester blanc fixe."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Restart the app to apply the language."
+msgstr "Redémarrez l'application pour appliquer la langue."
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "Choose..."
+msgstr "Choisir..."
+
+msgid "Use default"
+msgstr "Utiliser la valeur par défaut"
+
+msgid "Firmware folder"
+msgstr "Dossier du firmware"
+
+msgid "Skip the Check step"
+msgstr "Ignorer l'étape Vérifier"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Seulement pour une manette impossible à vérifier. Utilise l'image commerciale, et le résultat n'est pas confirmé après le flash."
+
+msgid "Version {version}"
+msgstr "Version {version}"
+
+msgid "Default: {path}"
+msgstr "Par défaut : {path}"
+
+msgid "Set up this computer"
+msgstr "Préparer cet ordinateur"
+
+msgid "Firmware files"
+msgstr "Fichiers de firmware"
+
+msgid "Download firmware"
+msgstr "Télécharger le firmware"
+
+msgid "Device access rules"
+msgstr "Règles d'accès aux périphériques"
+
+msgid "Show rule text"
+msgstr "Afficher le texte des règles"
+
+msgid "Remove rules"
+msgstr "Supprimer les règles"
+
+msgid "Install rules"
+msgstr "Installer les règles"
+
+msgid "Controller access"
+msgstr "Accès à la manette"
+
+msgid "Rumble and Bluetooth"
+msgstr "Vibration et Bluetooth"
+
+msgid "Check again"
+msgstr "Vérifier à nouveau"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "{count} fichiers de firmware sur {total} sont absents ou endommagés."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Tous les fichiers de firmware sont téléchargés et vérifiés."
+
+msgid "Downloading..."
+msgstr "Téléchargement..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Certains fichiers n'ont pas pu être téléchargés. Vérifiez la connexion internet, ou choisissez dans les Paramètres un dossier contenant vos propres copies."
+
+msgid "Access rules are installed."
+msgstr "Les règles d'accès sont installées."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "Les règles d'accès sont installées mais obsolètes. Réinstallez-les."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "Les règles d'accès ne sont pas installées. Le flash en a besoin."
+
+msgid "Test input"
+msgstr "Tester les commandes"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Branchez ou connectez la manette, puis appuyez sur Démarrer. Les jeux utilisent les mêmes commandes."
+
+msgid "Rumble"
+msgstr "Vibration"
+
+msgid "Stop"
+msgstr "Arrêter"
+
+msgid "Lost the controller: {reason}"
+msgstr "Manette perdue : {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Aucun périphérique d'entrée de manette Stadia trouvé."
+
+msgid "Reading input."
+msgstr "Lecture des commandes."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "Lecture des commandes. La vibration nécessite le pilote hid-google-stadiaff."
+
+msgid "Unlock the controller"
+msgstr "Déverrouiller la manette"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Si le voyant se rallume, maintenez le bouton Stadia 4 secondes pour l'éteindre."
+
+msgid "Unplug the controller"
+msgstr "Débranchez la manette"
+
+msgid "Hold Menu while plugging in"
+msgstr "Maintenez Menu en la branchant"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Gardez Menu enfoncé pendant que vous rebranchez le câble. Le voyant doit rester éteint. S'il s'allume, débranchez et réessayez."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Appuyez sur Menu + Assistant + A + Y en même temps"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Appuyez sur les quatre en même temps. Aucun voyant ni vibration ne le confirme."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Déverrouillée. La manette est prête à être flashée."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Déjà déverrouillée : le flashloader tourne déjà."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "La manette est toujours en mode normal. Débranchez-la et refaites les étapes."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "En attente de la manette déverrouillée..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Passez une manette Stadia en mode Bluetooth, puis configurez-la sous Linux."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Il vous faut la manette, un câble USB de données et environ 10 minutes."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "La manette doit rester branchée pendant l'écriture du firmware. Le mode Bluetooth ne peut pas être annulé avec cet outil."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Déjà en mode Bluetooth ? Passez directement à Appairer."

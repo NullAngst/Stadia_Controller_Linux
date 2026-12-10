@@ -1,0 +1,15 @@
+# Google's Stadia controller firmware for Bluetooth mode, build 337784.
+# These files are Google's signed images. They are NOT stored in this repo or
+# the AppImage; the app downloads them from the mirrors below and checks each
+# against its SHA-256. Hashes measured 2026-12-05, identical on all mirrors.
+#
+# mirror ChristopherKlay https://raw.githubusercontent.com/ChristopherKlay/stadiacontroller/main/data/{name}
+# mirror hazrpg https://raw.githubusercontent.com/hazrpg/stadia-flasher/main/controller/data/{name}
+# mirror uchks https://raw.githubusercontent.com/uchks/StadiaFW/main/bluetooth/{name}
+# mirror uchks https://raw.githubusercontent.com/uchks/StadiaFW/main/flashloader/{name}
+466ddd2dbcd8d1a66e2826f25849a6e5e45d9bb7e696e3fe0d500af56a5507a3  bruce_pvt_a_prod_signed.bin
+e0bbada02813b3bae8657261502bf36c6f93d1f46da3005b2bfae27a794bcaf0  bruce_dvt_a_stage_signed.bin
+2ba45219a35403c43a1a65130b278823b04f05635efe1c4a5a6989a0c78b7245  bruce_dvt_a_dev_signed.bin
+c39ea8962cc3094a9167ba80634f1ea0652b747b4572d1de2802d9f2f4e144c5  restricted_ivt_flashloader.bin
+9fb11e0bf9816b502d9abf42a4895aeaad6ff516ac09beeea2bf0b3c756349d0  flashloader_fcb_get_vendor_id.bin
+c33b647b308ff189ab3c4daab1af0651247dbe0e7834185717f988aa3b9719fd  flashloader_fcb_w25q128jw.bin
