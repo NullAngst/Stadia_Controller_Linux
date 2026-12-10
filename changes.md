@@ -1,3 +1,9 @@
+2026.12.10 - Build fix
+
+* AppImage build: python-appimage now only builds the AppDir, which is then packaged from a space-free path with python-appimage's own packaging function
+
+Reasons for changes: python-appimage names its output after the desktop entry's Name ("Stadia Controller Linux") and packages it through an unquoted shell command, so the spaces made the first release build fail at the last step on both architectures.
+
 2026.12.10 - First release
 
 * Flashes Google's Bluetooth firmware (build 337784) onto a Stadia controller through NXP's SPSDK: SDP stage, flashloader, flash chip detection, erase, write, boot slot, restart, confirm

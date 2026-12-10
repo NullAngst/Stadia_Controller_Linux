@@ -59,13 +59,28 @@ cp -- "$root/packaging/icon.svg" "$app/stadia_controller_linux.svg"
 # shellcheck disable=SC2016  # the template placeholder is expanded by python-appimage, not the shell
 printf '#! /bin/bash\n{{ python-executable }} -s -m stadia_controller_linux "$@"\n' >"$app/entrypoint.sh"
 
-mkdir -p -- "$root/dist"
+# python-appimage names its output after the desktop file's Name ("Stadia
+# Controller Linux") and packages it through an unquoted shell command, so the
+# spaces break the final step. Build the AppDir only, move it to a space-free
+# path, then package it with python-appimage's own packaging function.
 (
     cd -- "$tmp" || exit 1
-    "$tmp/venv/bin/python-appimage" build app -p "$PYTHON_VERSION" -n stadia_controller_linux "$app"
+    "$tmp/venv/bin/python-appimage" build app --no-packaging -p "$PYTHON_VERSION" "$app"
+    built=0
+    for dir in "$tmp"/*-"$arch"; do
+        [ -d "$dir" ] || continue
+        mv -- "$dir" "$tmp/AppDir"
+        built=$((built + 1))
+    done
+    if [ "$built" -ne 1 ]; then
+        printf 'Expected one AppDir from python-appimage, found %s\n' "$built" >&2
+        exit 1
+    fi
+    "$tmp/venv/bin/python" -c 'from python_appimage.appimage import build_appimage; build_appimage("AppDir", destination="app.AppImage")'
 )
+mkdir -p -- "$root/dist"
 out="$root/dist/Stadia_Controller_Linux-$version-$arch.AppImage"
-mv -- "$tmp/stadia_controller_linux-$arch.AppImage" "$out"
+mv -- "$tmp/app.AppImage" "$out"
 chmod +x -- "$out"
 (
     cd -- "$root/dist" || exit 1
