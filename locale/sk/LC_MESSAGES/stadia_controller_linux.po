@@ -1,0 +1,512 @@
+# Slovak translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Slovak\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Nie je to adresa Bluetooth: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "BlueZ (bluetoothctl) nie je nainštalovaný. Je potrebný na spárovanie."
+
+msgid "Pairing failed: {reason}"
+msgstr "Spárovanie zlyhalo: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "Označenie ovládača ako dôveryhodného zlyhalo: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Spárované, ale pripojenie zlyhalo: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "Zabudnutie ovládača zlyhalo: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "Ovládač nemá rozhranie výrobcu. Je to ovládač Stadia?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Chýba oprávnenie na otvorenie ovládača. Nainštalujte pravidlá udev na stránke Príprava."
+
+msgid "Could not read the controller: {error}"
+msgstr "Ovládač sa nedá prečítať: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "Súbor firmvéru {name} chýba. Stiahnite ho na stránke Príprava."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "Súbor firmvéru {name} nezodpovedá známemu odtlačku. Stiahnite ho znova."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Tento nástroj tento ovládač nepozná (flash 0x{value:04X}). Nič sa nezapísalo."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "Flashloader odmietol {what}: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "Flashloader prestal odpovedať počas {what}: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "Flashloader nevrátil žiadne údaje pre 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "Flashloader sa objavil, ale nedal sa otvoriť: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "Flashloader sa neobjavil. Odpojte ho a zopakujte kroky odomknutia."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Tento nástroj nemôže zapísať tento obraz firmvéru."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "Ovládač vibrácií hid-google-stadiaff je k dispozícii."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "Ovládač vibrácií hid-google-stadiaff sa nenašiel. Tlačidlá a páčky aj tak fungujú."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "Služba Bluetooth nebeží. Spustite ju, aby ste mohli párovať."
+
+msgid "No Bluetooth adapter found."
+msgstr "Nenašiel sa žiadny adaptér Bluetooth."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "Adaptér Bluetooth je vypnutý. Párovanie ho zapne."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "Bluetooth je pripravený ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Tento nástroj tento ovládač nepozná (MCU 0x{value:08X}). Nič sa nezapísalo."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Nie je pripojený žiadny ovládač. Pripojte ho a otestujte prístup."
+
+msgid "Can open {device} at {path}"
+msgstr "Zariadenie {device} sa dá otvoriť v {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "Chýba oprávnenie k {path} ({device}). Nainštalujte pravidlá udev."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "Odomknutý ovládač tu už nie je. Odpojte ho a zopakujte kroky odomknutia."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "Odomknutý ovládač sa nedá otvoriť: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "Odoslanie flashloadera zlyhalo: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Ovládače so sériovým číslom začínajúcim na {prefix} sa nedajú flashovať. Nástroj Googlu ich tiež odmietal."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "Chýba libusb, takže sa nedajú vypísať zariadenia USB."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Je pripojených viac ovládačov. Odpojte všetky okrem jedného."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Nenašiel sa žiadny ovládač. Pripojte ho dátovým káblom USB."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "Ovládač je v režime, ktorý tento nástroj nepoužíva ({device}). Odpojte ho a pripojte normálne."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "Ovládač je už odomknutý. Odpojte ho a pripojte normálne, aby ste ho skontrolovali."
+
+msgid "The controller went away. Plug it in again."
+msgstr "Ovládač zmizol. Pripojte ho znova."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Už v režime Bluetooth, zostava {build}. Prejdite na Párovanie."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "Batéria je na {percent}%. Najprv ju nabite aspoň na 10%; z prázdnej to trvá až 30 minút."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Pripravené. Pokračujte odomknutím ovládača."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Nič sa nezmenilo. Odpojte ho a začnite znova."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Nič sa nezmenilo. Odpojte ho a zopakujte kroky odomknutia."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Do pamäte flash sa nič nezapísalo. Odpojte ho a zopakujte kroky odomknutia."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "Zápis sa zastavil v polovici. Zopakujte kroky odomknutia a flashujte znova."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "Ovládač sa vrátil so zostavou {build}. Spustite Kontrolu a skúste to znova."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Odpojte, podržte Stadia 10 sekúnd, pripojte a potom stlačte Kontrola."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "Ovládač sa do 15 sekúnd nevrátil."
+
+msgid "The build did not change."
+msgstr "Zostava sa nezmenila."
+
+msgid "Light"
+msgstr "Svetlý"
+
+msgid "Dark"
+msgstr "Tmavý"
+
+msgid "Welcome"
+msgstr "Vitajte"
+
+msgid "Setup"
+msgstr "Príprava"
+
+msgid "Check"
+msgstr "Kontrola"
+
+msgid "Unlock"
+msgstr "Odomknutie"
+
+msgid "Flash"
+msgstr "Flashovanie"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Pair"
+msgstr "Párovanie"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Log"
+msgstr "Denník"
+
+msgid "Settings"
+msgstr "Nastavenia"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "Firmvér sa zapisuje. Počkajte, kým sa to dokončí."
+
+msgid "Still writing"
+msgstr "Prebieha zápis"
+
+msgid "Run these commands"
+msgstr "Spustite tieto príkazy"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Tu sa nepodarilo získať oprávnenia správcu. Spustite tieto príkazy v termináli a potom stlačte Skontrolovať znova."
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Check the controller"
+msgstr "Kontrola ovládača"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Pripojte ovládač normálne dátovým káblom USB a potom stlačte Skontrolovať ovládač."
+
+msgid "Serial"
+msgstr "Sériové číslo"
+
+msgid "Mode"
+msgstr "Režim"
+
+msgid "Firmware build"
+msgstr "Zostava firmvéru"
+
+msgid "Battery"
+msgstr "Batéria"
+
+msgid "Firmware image"
+msgstr "Obraz firmvéru"
+
+msgid "Check controller"
+msgstr "Skontrolovať ovládač"
+
+msgid "Go to Pair"
+msgstr "Prejsť na Párovanie"
+
+msgid "Next"
+msgstr "Ďalej"
+
+msgid "Checking..."
+msgstr "Prebieha kontrola..."
+
+msgid "Bluetooth mode"
+msgstr "Režim Bluetooth"
+
+msgid "Wi-Fi mode"
+msgstr "Režim Wi-Fi"
+
+msgid "Early hardware (DVT)"
+msgstr "Raný hardvér (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Predajná verzia (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Teraz ho spárujte cez Bluetooth, alebo pripojte ďalší ovládač a flashujte aj ten."
+
+msgid "Flash another controller"
+msgstr "Flashovať ďalší ovládač"
+
+msgid "Pair now"
+msgstr "Spárovať teraz"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "V tejto relácii sa zatiaľ neflashoval žiadny ovládač."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Režim Bluetooth, zostava {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashované. Pripojte ovládač normálne a spustite Kontrolu na potvrdenie zostavy."
+
+msgid "Load flashloader"
+msgstr "Nahrať flashloader"
+
+msgid "Detect chip"
+msgstr "Zistiť čip"
+
+msgid "Erase"
+msgstr "Vymazať"
+
+msgid "Write"
+msgstr "Zapísať"
+
+msgid "Restart"
+msgstr "Reštartovať"
+
+msgid "Confirm"
+msgstr "Potvrdiť"
+
+msgid "Write Bluetooth firmware"
+msgstr "Zapísať firmvér Bluetooth"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "NEODPÁJAJTE OVLÁDAČ, KÝM SA TO NEDOKONČÍ."
+
+msgid "Start"
+msgstr "Spustiť"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Chýbajú súbory firmvéru. Stiahnite ich na stránke Príprava."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Najprv spustite Kontrolu. (V Nastaveniach ju možno preskočiť na vlastné riziko.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "Ovládač ešte nie je odomknutý. Postupujte podľa krokov Odomknutia."
+
+msgid "Try again"
+msgstr "Skúsiť znova"
+
+msgid "Log file: {path}"
+msgstr "Súbor denníka: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "Denník sa uchováva len v pamäti."
+
+msgid "Save..."
+msgstr "Uložiť..."
+
+msgid "Save log"
+msgstr "Uložiť denník"
+
+msgid "Pair over Bluetooth"
+msgstr "Párovanie cez Bluetooth"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Podržte Y + Stadia 2 sekundy"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "Keď je ovládač pripravený na spárovanie, svetlo bliká oranžovo. Potom stlačte Hľadať."
+
+msgid "Scan"
+msgstr "Hľadať"
+
+msgid "Forget"
+msgstr "Zabudnúť"
+
+msgid "Scanning for 10 seconds..."
+msgstr "Hľadá sa 10 sekúnd..."
+
+msgid "Pairing..."
+msgstr "Páruje sa..."
+
+msgid "Forgetting..."
+msgstr "Zabúda sa..."
+
+msgid "connected"
+msgstr "pripojené"
+
+msgid "paired"
+msgstr "spárované"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Nenašiel sa žiadny ovládač Stadia. Skontrolujte, či svetlo bliká oranžovo, a hľadajte znova."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Spárované a pripojené. Svetlo by malo svietiť trvalo na bielo."
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Restart the app to apply the language."
+msgstr "Reštartujte aplikáciu, aby sa jazyk prejavil."
+
+msgid "Theme"
+msgstr "Motív"
+
+msgid "Choose..."
+msgstr "Vybrať..."
+
+msgid "Use default"
+msgstr "Použiť predvolený"
+
+msgid "Firmware folder"
+msgstr "Priečinok firmvéru"
+
+msgid "Skip the Check step"
+msgstr "Preskočiť krok Kontrola"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Len pre ovládač, ktorý sa nedá skontrolovať. Použije predajný obraz a výsledok sa po flashovaní nepotvrdí."
+
+msgid "Version {version}"
+msgstr "Verzia {version}"
+
+msgid "Default: {path}"
+msgstr "Predvolený: {path}"
+
+msgid "Set up this computer"
+msgstr "Pripraviť tento počítač"
+
+msgid "Firmware files"
+msgstr "Súbory firmvéru"
+
+msgid "Download firmware"
+msgstr "Stiahnuť firmvér"
+
+msgid "Device access rules"
+msgstr "Pravidlá prístupu k zariadeniam"
+
+msgid "Show rule text"
+msgstr "Zobraziť text pravidiel"
+
+msgid "Remove rules"
+msgstr "Odstrániť pravidlá"
+
+msgid "Install rules"
+msgstr "Nainštalovať pravidlá"
+
+msgid "Controller access"
+msgstr "Prístup k ovládaču"
+
+msgid "Rumble and Bluetooth"
+msgstr "Vibrácie a Bluetooth"
+
+msgid "Check again"
+msgstr "Skontrolovať znova"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "Chýba alebo je poškodených {count} z {total} súborov firmvéru."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Všetky súbory firmvéru sú stiahnuté a overené."
+
+msgid "Downloading..."
+msgstr "Sťahuje sa..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Niektoré súbory sa nepodarilo stiahnuť. Skontrolujte pripojenie na internet, alebo v Nastaveniach vyberte priečinok s vlastnými kópiami."
+
+msgid "Access rules are installed."
+msgstr "Pravidlá prístupu sú nainštalované."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "Pravidlá prístupu sú nainštalované, ale zastarané. Nainštalujte ich znova."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "Pravidlá prístupu nie sú nainštalované. Flashovanie ich potrebuje."
+
+msgid "Test input"
+msgstr "Test vstupu"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Pripojte ovládač káblom alebo bezdrôtovo a potom stlačte Spustiť. Hry používajú rovnaký vstup."
+
+msgid "Rumble"
+msgstr "Vibrácie"
+
+msgid "Stop"
+msgstr "Zastaviť"
+
+msgid "Lost the controller: {reason}"
+msgstr "Ovládač sa stratil: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Nenašlo sa vstupné zariadenie ovládača Stadia."
+
+msgid "Reading input."
+msgstr "Číta sa vstup."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "Číta sa vstup. Vibrácie vyžadujú ovládač hid-google-stadiaff."
+
+msgid "Unlock the controller"
+msgstr "Odomknúť ovládač"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Ak sa svetlo znova rozsvieti, podržte tlačidlo Stadia 4 sekundy, aby ste ho vypli."
+
+msgid "Unplug the controller"
+msgstr "Odpojte ovládač"
+
+msgid "Hold Menu while plugging in"
+msgstr "Pri pripájaní držte Menu"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Držte Menu, kým kábel znova zapájate. Svetlo by malo zostať zhasnuté. Ak sa rozsvieti, odpojte ho a skúste to znova."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Stlačte naraz Menu + Assistant + A + Y"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Stlačte všetky štyri naraz. Žiadne svetlo ani vibrácia to nepotvrdí."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Odomknuté. Ovládač je pripravený na flashovanie."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Odomknuté už predtým: flashloader už beží."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "Ovládač je stále v normálnom režime. Odpojte ho a zopakujte kroky."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "Čaká sa na odomknutý ovládač..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Prepnite ovládač Stadia do režimu Bluetooth a potom ho nastavte v Linuxe."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Potrebujete ovládač, dátový kábel USB a asi 10 minút."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "Ovládač musí zostať pripojený, kým sa zapisuje firmvér. Režim Bluetooth sa týmto nástrojom nedá vrátiť."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Už v režime Bluetooth? Prejdite rovno na Párovanie."

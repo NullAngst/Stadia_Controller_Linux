@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Stadia Controller Linux
+Comment=Flash a Stadia controller to Bluetooth mode and set it up on Linux
+Exec=stadia_controller_linux
+Icon=stadia_controller_linux
+Categories=Utility;Settings;HardwareSettings;
+Keywords=Stadia;controller;gamepad;Bluetooth;firmware;
+Terminal=false

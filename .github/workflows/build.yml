@@ -1,0 +1,54 @@
+# Builds the AppImages for an existing release.
+#
+# 1. Releases > Draft a new release > create a tag (like v1.1.0) > Publish.
+# 2. Actions > build > Run workflow > pick that tag under "Use workflow from" > Run.
+# The AppImages and their .sha256 files are attached to that release.
+name: build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Must run on a tag that has a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_REF_TYPE" != "tag" ]; then
+            printf '::error::Run this on a release tag: pick the tag under "Use workflow from", not a branch.\n'
+            exit 1
+          fi
+          if ! gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            printf '::error::No release exists for tag %s yet. Create the release on the Releases page first.\n' "$GITHUB_REF_NAME"
+            exit 1
+          fi
+
+  appimage:
+    needs: guard
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, ubuntu-24.04-arm]  # arm has no "latest" label; see maintenance.md
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext build-essential
+      - name: Build
+        env:
+          APPIMAGE_EXTRACT_AND_RUN: "1"  # run appimagetool without FUSE on the runner
+        run: bash packaging/build_appimage.sh "$GITHUB_REF_NAME"
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" dist/*.AppImage dist/*.sha256 --clobber --repo "$GITHUB_REPOSITORY"

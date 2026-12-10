@@ -1,0 +1,512 @@
+# Portuguese (Portugal) translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Portuguese (Portugal)\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Não é um endereço Bluetooth: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "O BlueZ (bluetoothctl) não está instalado. É necessário para emparelhar."
+
+msgid "Pairing failed: {reason}"
+msgstr "Falha ao emparelhar: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "Falha ao marcar o comando como fidedigno: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Emparelhado, mas a ligação falhou: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "Falha ao esquecer o comando: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "O comando não tem interface do fabricante. É um comando Stadia?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Sem permissão para abrir o comando. Instale as regras udev na página Preparação."
+
+msgid "Could not read the controller: {error}"
+msgstr "Não foi possível ler o comando: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "O ficheiro de firmware {name} está em falta. Transfira-o na página Preparação."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "O ficheiro de firmware {name} não corresponde ao hash conhecido. Transfira-o novamente."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Esta ferramenta não conhece este comando (flash 0x{value:04X}). Nada foi escrito."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "O flashloader recusou {what}: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "O flashloader deixou de responder durante {what}: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "O flashloader não devolveu dados para 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "O flashloader apareceu, mas não foi possível abri-lo: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "O flashloader não apareceu. Desligue e repita os passos de desbloqueio."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Esta ferramenta não consegue escrever esta imagem de firmware."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "O controlador de vibração hid-google-stadiaff está disponível."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "Controlador de vibração hid-google-stadiaff não encontrado. Os botões e os manípulos funcionam na mesma."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "O serviço Bluetooth não está em execução. Inicie-o para emparelhar."
+
+msgid "No Bluetooth adapter found."
+msgstr "Nenhum adaptador Bluetooth encontrado."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "O adaptador Bluetooth está desligado. O emparelhamento vai ligá-lo."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "O Bluetooth está pronto ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Esta ferramenta não conhece este comando (MCU 0x{value:08X}). Nada foi escrito."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Nenhum comando ligado. Ligue-o para testar o acesso."
+
+msgid "Can open {device} at {path}"
+msgstr "É possível abrir {device} em {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "Sem permissão em {path} ({device}). Instale as regras udev."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "O comando desbloqueado já não está lá. Desligue e repita os passos de desbloqueio."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "Não foi possível abrir o comando desbloqueado: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "Falha ao enviar o flashloader: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Os comandos com número de série a começar por {prefix} não podem ser flashados. A ferramenta da Google também os recusava."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "Falta a libusb, por isso não é possível listar os dispositivos USB."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Está ligado mais do que um comando. Desligue todos exceto um."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Nenhum comando encontrado. Ligue-o com um cabo USB de dados."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "O comando está num modo que esta ferramenta não usa ({device}). Desligue-o e volte a ligá-lo normalmente."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "O comando já está desbloqueado. Desligue-o e ligue-o normalmente para o verificar."
+
+msgid "The controller went away. Plug it in again."
+msgstr "O comando desapareceu. Volte a ligá-lo."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Já está no modo Bluetooth, build {build}. Avance para Emparelhar."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "A bateria está a {percent}%. Carregue-a primeiro até pelo menos 10%; a partir de vazia demora até 30 minutos."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Pronto. Avance para desbloquear o comando."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Nada foi alterado. Desligue e comece de novo."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Nada foi alterado. Desligue e repita os passos de desbloqueio."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Nada foi escrito na flash. Desligue e repita os passos de desbloqueio."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "A escrita parou a meio. Repita os passos de desbloqueio e flashe novamente."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "O comando voltou com a build {build}. Execute Verificar e tente de novo."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Desligue, mantenha Stadia premido 10 segundos, ligue e prima Verificar."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "O comando não voltou em 15 segundos."
+
+msgid "The build did not change."
+msgstr "A build não mudou."
+
+msgid "Light"
+msgstr "Claro"
+
+msgid "Dark"
+msgstr "Escuro"
+
+msgid "Welcome"
+msgstr "Boas-vindas"
+
+msgid "Setup"
+msgstr "Preparação"
+
+msgid "Check"
+msgstr "Verificar"
+
+msgid "Unlock"
+msgstr "Desbloquear"
+
+msgid "Flash"
+msgstr "Flashar"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "Pair"
+msgstr "Emparelhar"
+
+msgid "Test"
+msgstr "Teste"
+
+msgid "Log"
+msgstr "Registo"
+
+msgid "Settings"
+msgstr "Definições"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "O firmware está a ser escrito. Aguarde até terminar."
+
+msgid "Still writing"
+msgstr "Escrita em curso"
+
+msgid "Run these commands"
+msgstr "Execute estes comandos"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Não foi possível obter direitos de administrador aqui. Execute estes comandos num terminal e prima Verificar novamente."
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Check the controller"
+msgstr "Verificar o comando"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Ligue o comando normalmente com um cabo USB de dados e prima Verificar comando."
+
+msgid "Serial"
+msgstr "Número de série"
+
+msgid "Mode"
+msgstr "Modo"
+
+msgid "Firmware build"
+msgstr "Build do firmware"
+
+msgid "Battery"
+msgstr "Bateria"
+
+msgid "Firmware image"
+msgstr "Imagem do firmware"
+
+msgid "Check controller"
+msgstr "Verificar comando"
+
+msgid "Go to Pair"
+msgstr "Ir para Emparelhar"
+
+msgid "Next"
+msgstr "Seguinte"
+
+msgid "Checking..."
+msgstr "A verificar..."
+
+msgid "Bluetooth mode"
+msgstr "Modo Bluetooth"
+
+msgid "Wi-Fi mode"
+msgstr "Modo Wi-Fi"
+
+msgid "Early hardware (DVT)"
+msgstr "Hardware inicial (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Comercial (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "A seguir, emparelhe-o por Bluetooth, ou ligue outro comando e flashe-o também."
+
+msgid "Flash another controller"
+msgstr "Flashar outro comando"
+
+msgid "Pair now"
+msgstr "Emparelhar agora"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Ainda não foi flashado nenhum comando nesta sessão."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Modo Bluetooth, build {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashado. Ligue o comando normalmente e execute Verificar para confirmar a build."
+
+msgid "Load flashloader"
+msgstr "Carregar flashloader"
+
+msgid "Detect chip"
+msgstr "Detetar chip"
+
+msgid "Erase"
+msgstr "Apagar"
+
+msgid "Write"
+msgstr "Escrever"
+
+msgid "Restart"
+msgstr "Reiniciar"
+
+msgid "Confirm"
+msgstr "Confirmar"
+
+msgid "Write Bluetooth firmware"
+msgstr "Escrever firmware Bluetooth"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "NÃO DESLIGUE O COMANDO ATÉ ISTO TERMINAR."
+
+msgid "Start"
+msgstr "Iniciar"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Faltam ficheiros de firmware. Transfira-os na página Preparação."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Execute primeiro Verificar. (Nas Definições pode saltá-lo, por sua conta e risco.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "O comando ainda não está desbloqueado. Siga os passos de Desbloquear."
+
+msgid "Try again"
+msgstr "Tentar novamente"
+
+msgid "Log file: {path}"
+msgstr "Ficheiro de registo: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "O registo é mantido apenas em memória."
+
+msgid "Save..."
+msgstr "Guardar..."
+
+msgid "Save log"
+msgstr "Guardar registo"
+
+msgid "Pair over Bluetooth"
+msgstr "Emparelhar por Bluetooth"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Mantenha Y + Stadia premidos 2 segundos"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "A luz pisca a laranja quando o comando está pronto para emparelhar. Depois prima Procurar."
+
+msgid "Scan"
+msgstr "Procurar"
+
+msgid "Forget"
+msgstr "Esquecer"
+
+msgid "Scanning for 10 seconds..."
+msgstr "A procurar durante 10 segundos..."
+
+msgid "Pairing..."
+msgstr "A emparelhar..."
+
+msgid "Forgetting..."
+msgstr "A esquecer..."
+
+msgid "connected"
+msgstr "ligado"
+
+msgid "paired"
+msgstr "emparelhado"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Nenhum comando Stadia encontrado. Confirme que a luz pisca a laranja e procure novamente."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Emparelhado e ligado. A luz deve ficar branca fixa."
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Restart the app to apply the language."
+msgstr "Reinicie a aplicação para aplicar o idioma."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Choose..."
+msgstr "Escolher..."
+
+msgid "Use default"
+msgstr "Usar predefinição"
+
+msgid "Firmware folder"
+msgstr "Pasta do firmware"
+
+msgid "Skip the Check step"
+msgstr "Saltar o passo Verificar"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Só para um comando que não pode ser verificado. Usa a imagem comercial, e o resultado não é confirmado depois de flashar."
+
+msgid "Version {version}"
+msgstr "Versão {version}"
+
+msgid "Default: {path}"
+msgstr "Predefinição: {path}"
+
+msgid "Set up this computer"
+msgstr "Preparar este computador"
+
+msgid "Firmware files"
+msgstr "Ficheiros de firmware"
+
+msgid "Download firmware"
+msgstr "Transferir firmware"
+
+msgid "Device access rules"
+msgstr "Regras de acesso a dispositivos"
+
+msgid "Show rule text"
+msgstr "Mostrar texto das regras"
+
+msgid "Remove rules"
+msgstr "Remover regras"
+
+msgid "Install rules"
+msgstr "Instalar regras"
+
+msgid "Controller access"
+msgstr "Acesso ao comando"
+
+msgid "Rumble and Bluetooth"
+msgstr "Vibração e Bluetooth"
+
+msgid "Check again"
+msgstr "Verificar novamente"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "Faltam ou estão danificados {count} de {total} ficheiros de firmware."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Todos os ficheiros de firmware estão transferidos e verificados."
+
+msgid "Downloading..."
+msgstr "A transferir..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Não foi possível transferir alguns ficheiros. Verifique a ligação à internet, ou escolha nas Definições uma pasta com as suas próprias cópias."
+
+msgid "Access rules are installed."
+msgstr "As regras de acesso estão instaladas."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "As regras de acesso estão instaladas mas desatualizadas. Instale-as novamente."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "As regras de acesso não estão instaladas. São necessárias para flashar."
+
+msgid "Test input"
+msgstr "Testar entrada"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Ligue o comando por cabo ou Bluetooth e prima Iniciar. Os jogos usam a mesma entrada."
+
+msgid "Rumble"
+msgstr "Vibração"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Lost the controller: {reason}"
+msgstr "Comando perdido: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Nenhum dispositivo de entrada de um comando Stadia encontrado."
+
+msgid "Reading input."
+msgstr "A ler a entrada."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "A ler a entrada. A vibração precisa do controlador hid-google-stadiaff."
+
+msgid "Unlock the controller"
+msgstr "Desbloquear o comando"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Se a luz voltar a acender, mantenha o botão Stadia premido 4 segundos para o desligar."
+
+msgid "Unplug the controller"
+msgstr "Desligue o comando"
+
+msgid "Hold Menu while plugging in"
+msgstr "Mantenha Menu premido ao ligar"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Mantenha Menu premido enquanto volta a ligar o cabo. A luz deve ficar apagada. Se acender, desligue e tente de novo."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Prima Menu + Assistant + A + Y ao mesmo tempo"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Prima os quatro ao mesmo tempo. Não há luz nem vibração a confirmar."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Desbloqueado. O comando está pronto para flashar."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Desbloqueado antes: o flashloader já está em execução."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "O comando continua no modo normal. Desligue-o e repita os passos."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "À espera do comando desbloqueado..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Passe um comando Stadia para o modo Bluetooth e depois configure-o no Linux."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Precisa do comando, de um cabo USB de dados e de cerca de 10 minutos."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "O comando tem de ficar ligado enquanto o firmware é escrito. O modo Bluetooth não pode ser anulado com esta ferramenta."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Já está no modo Bluetooth? Avance diretamente para Emparelhar."

@@ -1,0 +1,512 @@
+# Turkish translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Bluetooth adresi değil: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "BlueZ (bluetoothctl) kurulu değil. Eşleştirme için gerekli."
+
+msgid "Pairing failed: {reason}"
+msgstr "Eşleştirme başarısız: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "Denetleyiciye güvenilemedi: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Eşleştirildi ama bağlantı başarısız: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "Denetleyici unutulamadı: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "Denetleyicinin üretici arayüzü yok. Bu bir Stadia denetleyicisi mi?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Denetleyiciyi açma izni yok. Hazırlık sayfasından udev kurallarını kurun."
+
+msgid "Could not read the controller: {error}"
+msgstr "Denetleyici okunamadı: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "{name} donanım yazılımı dosyası eksik. Hazırlık sayfasından indirin."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "{name} donanım yazılımı dosyası bilinen hash değeriyle eşleşmiyor. Yeniden indirin."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Bu araç bu denetleyiciyi tanımıyor (flash 0x{value:04X}). Hiçbir şey yazılmadı."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "Flashloader {what} komutunu reddetti: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "Flashloader {what} sırasında yanıt vermeyi bıraktı: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "Flashloader 0x{address:08X} için veri döndürmedi."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "Flashloader göründü ama açılamadı: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "Flashloader görünmedi. Çıkarın, sonra kilit açma adımlarını yeniden yapın."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Bu araç bu donanım yazılımı görüntüsünü yazamaz."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "hid-google-stadiaff titreşim sürücüsü mevcut."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "hid-google-stadiaff titreşim sürücüsü bulunamadı. Düğmeler ve çubuklar yine de çalışır."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "Bluetooth hizmeti çalışmıyor. Eşleştirmek için başlatın."
+
+msgid "No Bluetooth adapter found."
+msgstr "Bluetooth adaptörü bulunamadı."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "Bluetooth adaptörü kapalı. Eşleştirme onu açacak."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "Bluetooth hazır ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Bu araç bu denetleyiciyi tanımıyor (MCU 0x{value:08X}). Hiçbir şey yazılmadı."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Takılı denetleyici yok. Erişimi denemek için takın."
+
+msgid "Can open {device} at {path}"
+msgstr "{device} şurada açılabiliyor: {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "{path} için izin yok ({device}). udev kurallarını kurun."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "Kilidi açılan denetleyici artık yok. Çıkarın ve kilit açma adımlarını yeniden yapın."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "Kilidi açılan denetleyici açılamadı: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "Flashloader gönderilemedi: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Seri numarası {prefix} ile başlayan denetleyiciler flaşlanamaz. Google'ın aracı da bunları reddediyordu."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "libusb eksik, bu yüzden USB aygıtları listelenemiyor."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Birden fazla denetleyici takılı. Biri hariç hepsini çıkarın."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Denetleyici bulunamadı. Bir USB veri kablosuyla takın."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "Denetleyici bu aracın kullanmadığı bir modda ({device}). Çıkarın ve normal şekilde takın."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "Denetleyicinin kilidi zaten açık. Denetlemek için çıkarın ve normal şekilde takın."
+
+msgid "The controller went away. Plug it in again."
+msgstr "Denetleyici kayboldu. Yeniden takın."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Zaten Bluetooth modunda, sürüm {build}. Eşleştir'e geçin."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "Pil %{percent} seviyesinde. Önce en az %10'a kadar şarj edin; boştan bu 30 dakikaya kadar sürer."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Hazır. Denetleyicinin kilidini açmaya devam edin."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Hiçbir şey değişmedi. Çıkarın ve baştan başlayın."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Hiçbir şey değişmedi. Çıkarın, sonra kilit açma adımlarını yeniden yapın."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Flash belleğe hiçbir şey yazılmadı. Çıkarın, sonra kilit açma adımlarını yeniden yapın."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "Yazma yarıda kaldı. Kilit açma adımlarını yeniden yapın ve tekrar flaşlayın."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "Denetleyici {build} sürümüyle geri geldi. Denetle'yi çalıştırın, sonra yeniden deneyin."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Çıkarın, Stadia'yı 10 saniye basılı tutun, takın, sonra Denetle'ye basın."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "Denetleyici 15 saniye içinde geri gelmedi."
+
+msgid "The build did not change."
+msgstr "Sürüm değişmedi."
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Welcome"
+msgstr "Hoş geldiniz"
+
+msgid "Setup"
+msgstr "Hazırlık"
+
+msgid "Check"
+msgstr "Denetle"
+
+msgid "Unlock"
+msgstr "Kilit aç"
+
+msgid "Flash"
+msgstr "Flaşla"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Pair"
+msgstr "Eşleştir"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Log"
+msgstr "Günlük"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "Donanım yazılımı yazılıyor. Bitmesini bekleyin."
+
+msgid "Still writing"
+msgstr "Yazma sürüyor"
+
+msgid "Run these commands"
+msgstr "Bu komutları çalıştırın"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Burada yönetici hakları alınamadı. Bu komutları bir terminalde çalıştırın, sonra Yeniden denetle'ye basın."
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Check the controller"
+msgstr "Denetleyiciyi denetle"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Denetleyiciyi bir USB veri kablosuyla normal şekilde takın, sonra Denetleyiciyi denetle'ye basın."
+
+msgid "Serial"
+msgstr "Seri numarası"
+
+msgid "Mode"
+msgstr "Mod"
+
+msgid "Firmware build"
+msgstr "Donanım yazılımı sürümü"
+
+msgid "Battery"
+msgstr "Pil"
+
+msgid "Firmware image"
+msgstr "Donanım yazılımı görüntüsü"
+
+msgid "Check controller"
+msgstr "Denetleyiciyi denetle"
+
+msgid "Go to Pair"
+msgstr "Eşleştir'e git"
+
+msgid "Next"
+msgstr "İleri"
+
+msgid "Checking..."
+msgstr "Denetleniyor..."
+
+msgid "Bluetooth mode"
+msgstr "Bluetooth modu"
+
+msgid "Wi-Fi mode"
+msgstr "Wi-Fi modu"
+
+msgid "Early hardware (DVT)"
+msgstr "Erken donanım (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Perakende (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Şimdi Bluetooth ile eşleştirin ya da başka bir denetleyici takıp onu da flaşlayın."
+
+msgid "Flash another controller"
+msgstr "Başka bir denetleyici flaşla"
+
+msgid "Pair now"
+msgstr "Şimdi eşleştir"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Bu oturumda henüz hiçbir denetleyici flaşlanmadı."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Bluetooth modu, sürüm {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flaşlandı. Denetleyiciyi normal şekilde takın ve sürümü doğrulamak için Denetle'yi çalıştırın."
+
+msgid "Load flashloader"
+msgstr "Flashloader'ı yükle"
+
+msgid "Detect chip"
+msgstr "Yongayı algıla"
+
+msgid "Erase"
+msgstr "Sil"
+
+msgid "Write"
+msgstr "Yaz"
+
+msgid "Restart"
+msgstr "Yeniden başlat"
+
+msgid "Confirm"
+msgstr "Doğrula"
+
+msgid "Write Bluetooth firmware"
+msgstr "Bluetooth donanım yazılımını yaz"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "BU İŞLEM BİTENE KADAR DENETLEYİCİYİ ÇIKARMAYIN."
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Donanım yazılımı dosyaları eksik. Hazırlık sayfasından indirin."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Önce Denetle'yi çalıştırın. (Ayarlar'dan atlanabilir, riski size ait.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "Denetleyicinin kilidi henüz açılmadı. Kilit aç adımlarını izleyin."
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Log file: {path}"
+msgstr "Günlük dosyası: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "Günlük yalnızca bellekte tutuluyor."
+
+msgid "Save..."
+msgstr "Kaydet..."
+
+msgid "Save log"
+msgstr "Günlüğü kaydet"
+
+msgid "Pair over Bluetooth"
+msgstr "Bluetooth ile eşleştir"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Y + Stadia'yı 2 saniye basılı tutun"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "Denetleyici eşleşmeye hazır olduğunda ışık turuncu yanıp söner. Sonra Tara'ya basın."
+
+msgid "Scan"
+msgstr "Tara"
+
+msgid "Forget"
+msgstr "Unut"
+
+msgid "Scanning for 10 seconds..."
+msgstr "10 saniye taranıyor..."
+
+msgid "Pairing..."
+msgstr "Eşleştiriliyor..."
+
+msgid "Forgetting..."
+msgstr "Unutuluyor..."
+
+msgid "connected"
+msgstr "bağlı"
+
+msgid "paired"
+msgstr "eşleşmiş"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Stadia denetleyicisi bulunamadı. Işığın turuncu yanıp söndüğünü kontrol edin ve yeniden tarayın."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Eşleştirildi ve bağlandı. Işık sabit beyaz yanmalı."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Restart the app to apply the language."
+msgstr "Dili uygulamak için uygulamayı yeniden başlatın."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Choose..."
+msgstr "Seç..."
+
+msgid "Use default"
+msgstr "Varsayılanı kullan"
+
+msgid "Firmware folder"
+msgstr "Donanım yazılımı klasörü"
+
+msgid "Skip the Check step"
+msgstr "Denetle adımını atla"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Yalnızca denetlenemeyen bir denetleyici için. Perakende görüntüyü kullanır ve sonuç flaşlamadan sonra doğrulanmaz."
+
+msgid "Version {version}"
+msgstr "Sürüm {version}"
+
+msgid "Default: {path}"
+msgstr "Varsayılan: {path}"
+
+msgid "Set up this computer"
+msgstr "Bu bilgisayarı hazırla"
+
+msgid "Firmware files"
+msgstr "Donanım yazılımı dosyaları"
+
+msgid "Download firmware"
+msgstr "Donanım yazılımını indir"
+
+msgid "Device access rules"
+msgstr "Aygıt erişim kuralları"
+
+msgid "Show rule text"
+msgstr "Kural metnini göster"
+
+msgid "Remove rules"
+msgstr "Kuralları kaldır"
+
+msgid "Install rules"
+msgstr "Kuralları kur"
+
+msgid "Controller access"
+msgstr "Denetleyici erişimi"
+
+msgid "Rumble and Bluetooth"
+msgstr "Titreşim ve Bluetooth"
+
+msgid "Check again"
+msgstr "Yeniden denetle"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "{total} donanım yazılımı dosyasından {count} tanesi eksik ya da bozuk."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Tüm donanım yazılımı dosyaları indirildi ve doğrulandı."
+
+msgid "Downloading..."
+msgstr "İndiriliyor..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Bazı dosyalar indirilemedi. İnternet bağlantısını kontrol edin ya da Ayarlar'dan kendi kopyalarınızın olduğu bir klasör seçin."
+
+msgid "Access rules are installed."
+msgstr "Erişim kuralları kurulu."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "Erişim kuralları kurulu ama güncel değil. Yeniden kurun."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "Erişim kuralları kurulu değil. Flaşlama için gerekli."
+
+msgid "Test input"
+msgstr "Girişi test et"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Denetleyiciyi kabloyla ya da kablosuz bağlayın, sonra Başlat'a basın. Oyunlar aynı girişi kullanır."
+
+msgid "Rumble"
+msgstr "Titreşim"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Lost the controller: {reason}"
+msgstr "Denetleyici kayboldu: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Stadia denetleyicisi giriş aygıtı bulunamadı."
+
+msgid "Reading input."
+msgstr "Giriş okunuyor."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "Giriş okunuyor. Titreşim için hid-google-stadiaff sürücüsü gerekir."
+
+msgid "Unlock the controller"
+msgstr "Denetleyicinin kilidini aç"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Işık yeniden yanarsa kapatmak için Stadia düğmesini 4 saniye basılı tutun."
+
+msgid "Unplug the controller"
+msgstr "Denetleyiciyi çıkarın"
+
+msgid "Hold Menu while plugging in"
+msgstr "Takarken Menu'yü basılı tutun"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Kabloyu yeniden takarken Menu'yü basılı tutun. Işık kapalı kalmalı. Yanarsa çıkarın ve yeniden deneyin."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Menu + Assistant + A + Y'ye aynı anda basın"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Dördüne aynı anda basın. Bunu doğrulayan bir ışık ya da titreşim yok."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Kilit açıldı. Denetleyici flaşlamaya hazır."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Kilit daha önce açılmış: flashloader zaten çalışıyor."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "Denetleyici hâlâ normal modda. Çıkarın ve adımları tekrarlayın."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "Kilidi açılan denetleyici bekleniyor..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Bir Stadia denetleyicisini Bluetooth moduna geçirin, sonra Linux'ta kurun."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Denetleyiciye, bir USB veri kablosuna ve yaklaşık 10 dakikaya ihtiyacınız var."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "Donanım yazılımı yazılırken denetleyici takılı kalmalı. Bluetooth modu bu araçla geri alınamaz."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Zaten Bluetooth modunda mı? Doğrudan Eşleştir'e geçin."

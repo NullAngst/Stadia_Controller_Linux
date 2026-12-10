@@ -1,0 +1,512 @@
+# Catalan translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "No és una adreça Bluetooth: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "El BlueZ (bluetoothctl) no està instal·lat. Cal per emparellar."
+
+msgid "Pairing failed: {reason}"
+msgstr "No s'ha pogut emparellar: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "No s'ha pogut marcar el comandament com a de confiança: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Emparellat, però la connexió ha fallat: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "No s'ha pogut oblidar el comandament: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "El comandament no té interfície del fabricant. És un comandament Stadia?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "No hi ha permís per obrir el comandament. Instal·leu les regles udev a la pàgina Preparació."
+
+msgid "Could not read the controller: {error}"
+msgstr "No s'ha pogut llegir el comandament: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "Falta el fitxer de microprogramari {name}. Baixeu-lo a la pàgina Preparació."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "El fitxer de microprogramari {name} no coincideix amb el seu hash conegut. Torneu-lo a baixar."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Aquesta eina no coneix aquest comandament (flash 0x{value:04X}). No s'ha escrit res."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "El flashloader ha rebutjat {what}: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "El flashloader ha deixat de respondre durant {what}: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "El flashloader no ha retornat dades per a 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "El flashloader ha aparegut, però no s'ha pogut obrir: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "El flashloader no ha aparegut. Desconnecteu-lo i repetiu els passos de desbloqueig."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Aquesta eina no pot escriure aquesta imatge de microprogramari."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "El controlador de vibració hid-google-stadiaff està disponible."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "No s'ha trobat el controlador de vibració hid-google-stadiaff. Els botons i les palanques funcionen igualment."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "El servei Bluetooth no s'està executant. Inicieu-lo per emparellar."
+
+msgid "No Bluetooth adapter found."
+msgstr "No s'ha trobat cap adaptador Bluetooth."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "L'adaptador Bluetooth està apagat. L'emparellament l'encendrà."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "El Bluetooth està a punt ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Aquesta eina no coneix aquest comandament (MCU 0x{value:08X}). No s'ha escrit res."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "No hi ha cap comandament connectat. Connecteu-lo per provar l'accés."
+
+msgid "Can open {device} at {path}"
+msgstr "Es pot obrir {device} a {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "No hi ha permís a {path} ({device}). Instal·leu les regles udev."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "El comandament desbloquejat ja no hi és. Desconnecteu-lo i repetiu els passos de desbloqueig."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "No s'ha pogut obrir el comandament desbloquejat: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "No s'ha pogut enviar el flashloader: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Els comandaments amb un número de sèrie que comença per {prefix} no es poden flashejar. L'eina de Google també els rebutjava."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "Falta la libusb, així que no es poden llistar els dispositius USB."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Hi ha més d'un comandament connectat. Desconnecteu-los tots menys un."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "No s'ha trobat cap comandament. Connecteu-lo amb un cable USB de dades."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "El comandament és en un mode que aquesta eina no fa servir ({device}). Desconnecteu-lo i torneu-lo a connectar normalment."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "El comandament ja està desbloquejat. Desconnecteu-lo i connecteu-lo normalment per comprovar-lo."
+
+msgid "The controller went away. Plug it in again."
+msgstr "El comandament ha desaparegut. Torneu-lo a connectar."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Ja és en mode Bluetooth, compilació {build}. Aneu a Emparella."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "La bateria és al {percent}%. Carregueu-la primer almenys fins al 10%; des de buida triga fins a 30 minuts."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "A punt. Continueu per desbloquejar el comandament."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "No s'ha canviat res. Desconnecteu-lo i torneu a començar."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "No s'ha canviat res. Desconnecteu-lo i repetiu els passos de desbloqueig."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "No s'ha escrit res a la memòria flash. Desconnecteu-lo i repetiu els passos de desbloqueig."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "L'escriptura s'ha aturat a mig camí. Repetiu els passos de desbloqueig i torneu a flashejar."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "El comandament ha tornat amb la compilació {build}. Executeu Comprova i torneu-ho a provar."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Desconnecteu-lo, manteniu Stadia premut 10 segons, connecteu-lo i premeu Comprova."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "El comandament no ha tornat en 15 segons."
+
+msgid "The build did not change."
+msgstr "La compilació no ha canviat."
+
+msgid "Light"
+msgstr "Clar"
+
+msgid "Dark"
+msgstr "Fosc"
+
+msgid "Welcome"
+msgstr "Benvinguda"
+
+msgid "Setup"
+msgstr "Preparació"
+
+msgid "Check"
+msgstr "Comprova"
+
+msgid "Unlock"
+msgstr "Desbloqueja"
+
+msgid "Flash"
+msgstr "Flasheja"
+
+msgid "Done"
+msgstr "Fet"
+
+msgid "Pair"
+msgstr "Emparella"
+
+msgid "Test"
+msgstr "Prova"
+
+msgid "Log"
+msgstr "Registre"
+
+msgid "Settings"
+msgstr "Configuració"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "S'està escrivint el microprogramari. Espereu que acabi."
+
+msgid "Still writing"
+msgstr "Escriptura en curs"
+
+msgid "Run these commands"
+msgstr "Executeu aquestes ordres"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "No s'han pogut obtenir permisos d'administrador aquí. Executeu aquestes ordres en un terminal i premeu Torna a comprovar."
+
+msgid "Copy"
+msgstr "Copia"
+
+msgid "Check the controller"
+msgstr "Comprova el comandament"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Connecteu el comandament normalment amb un cable USB de dades i premeu Comprova el comandament."
+
+msgid "Serial"
+msgstr "Número de sèrie"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Firmware build"
+msgstr "Compilació del microprogramari"
+
+msgid "Battery"
+msgstr "Bateria"
+
+msgid "Firmware image"
+msgstr "Imatge del microprogramari"
+
+msgid "Check controller"
+msgstr "Comprova el comandament"
+
+msgid "Go to Pair"
+msgstr "Ves a Emparella"
+
+msgid "Next"
+msgstr "Següent"
+
+msgid "Checking..."
+msgstr "S'està comprovant..."
+
+msgid "Bluetooth mode"
+msgstr "Mode Bluetooth"
+
+msgid "Wi-Fi mode"
+msgstr "Mode Wi-Fi"
+
+msgid "Early hardware (DVT)"
+msgstr "Maquinari inicial (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Comercial (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Ara emparelleu-lo per Bluetooth, o connecteu un altre comandament i flashegeu-lo també."
+
+msgid "Flash another controller"
+msgstr "Flasheja un altre comandament"
+
+msgid "Pair now"
+msgstr "Emparella ara"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Encara no s'ha flashejat cap comandament en aquesta sessió."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Mode Bluetooth, compilació {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashejat. Connecteu el comandament normalment i executeu Comprova per confirmar la compilació."
+
+msgid "Load flashloader"
+msgstr "Carrega el flashloader"
+
+msgid "Detect chip"
+msgstr "Detecta el xip"
+
+msgid "Erase"
+msgstr "Esborra"
+
+msgid "Write"
+msgstr "Escriu"
+
+msgid "Restart"
+msgstr "Reinicia"
+
+msgid "Confirm"
+msgstr "Confirma"
+
+msgid "Write Bluetooth firmware"
+msgstr "Escriu el microprogramari Bluetooth"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "NO DESCONNECTEU EL COMANDAMENT FINS QUE AIXÒ ACABI."
+
+msgid "Start"
+msgstr "Inicia"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Falten fitxers de microprogramari. Baixeu-los a la pàgina Preparació."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Executeu primer Comprova. (A la Configuració es pot ometre, sota la vostra responsabilitat.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "El comandament encara no està desbloquejat. Seguiu els passos de Desbloqueja."
+
+msgid "Try again"
+msgstr "Torna-ho a provar"
+
+msgid "Log file: {path}"
+msgstr "Fitxer de registre: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "El registre només es desa a la memòria."
+
+msgid "Save..."
+msgstr "Desa..."
+
+msgid "Save log"
+msgstr "Desa el registre"
+
+msgid "Pair over Bluetooth"
+msgstr "Emparella per Bluetooth"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Manteniu Y + Stadia premuts 2 segons"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "El llum parpelleja en taronja quan el comandament està a punt per emparellar. Després premeu Cerca."
+
+msgid "Scan"
+msgstr "Cerca"
+
+msgid "Forget"
+msgstr "Oblida"
+
+msgid "Scanning for 10 seconds..."
+msgstr "S'està cercant durant 10 segons..."
+
+msgid "Pairing..."
+msgstr "S'està emparellant..."
+
+msgid "Forgetting..."
+msgstr "S'està oblidant..."
+
+msgid "connected"
+msgstr "connectat"
+
+msgid "paired"
+msgstr "emparellat"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "No s'ha trobat cap comandament Stadia. Comproveu que el llum parpelleja en taronja i torneu a cercar."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Emparellat i connectat. El llum hauria de quedar blanc fix."
+
+msgid "Language"
+msgstr "Llengua"
+
+msgid "Restart the app to apply the language."
+msgstr "Reinicieu l'aplicació per aplicar la llengua."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Choose..."
+msgstr "Tria..."
+
+msgid "Use default"
+msgstr "Usa la predeterminada"
+
+msgid "Firmware folder"
+msgstr "Carpeta del microprogramari"
+
+msgid "Skip the Check step"
+msgstr "Omet el pas Comprova"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Només per a un comandament que no es pot comprovar. Fa servir la imatge comercial, i el resultat no es confirma després de flashejar."
+
+msgid "Version {version}"
+msgstr "Versió {version}"
+
+msgid "Default: {path}"
+msgstr "Predeterminada: {path}"
+
+msgid "Set up this computer"
+msgstr "Prepara aquest ordinador"
+
+msgid "Firmware files"
+msgstr "Fitxers de microprogramari"
+
+msgid "Download firmware"
+msgstr "Baixa el microprogramari"
+
+msgid "Device access rules"
+msgstr "Regles d'accés als dispositius"
+
+msgid "Show rule text"
+msgstr "Mostra el text de les regles"
+
+msgid "Remove rules"
+msgstr "Elimina les regles"
+
+msgid "Install rules"
+msgstr "Instal·la les regles"
+
+msgid "Controller access"
+msgstr "Accés al comandament"
+
+msgid "Rumble and Bluetooth"
+msgstr "Vibració i Bluetooth"
+
+msgid "Check again"
+msgstr "Torna a comprovar"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "Falten o estan malmesos {count} de {total} fitxers de microprogramari."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Tots els fitxers de microprogramari estan baixats i verificats."
+
+msgid "Downloading..."
+msgstr "S'està baixant..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "No s'han pogut baixar alguns fitxers. Comproveu la connexió a internet, o trieu a la Configuració una carpeta amb les vostres pròpies còpies."
+
+msgid "Access rules are installed."
+msgstr "Les regles d'accés estan instal·lades."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "Les regles d'accés estan instal·lades però no actualitzades. Torneu-les a instal·lar."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "Les regles d'accés no estan instal·lades. Calen per flashejar."
+
+msgid "Test input"
+msgstr "Prova l'entrada"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Connecteu el comandament per cable o per Bluetooth i premeu Inicia. Els jocs fan servir la mateixa entrada."
+
+msgid "Rumble"
+msgstr "Vibració"
+
+msgid "Stop"
+msgstr "Atura"
+
+msgid "Lost the controller: {reason}"
+msgstr "S'ha perdut el comandament: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "No s'ha trobat cap dispositiu d'entrada d'un comandament Stadia."
+
+msgid "Reading input."
+msgstr "S'està llegint l'entrada."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "S'està llegint l'entrada. La vibració necessita el controlador hid-google-stadiaff."
+
+msgid "Unlock the controller"
+msgstr "Desbloqueja el comandament"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Si el llum es torna a encendre, manteniu el botó Stadia premut 4 segons per apagar-lo."
+
+msgid "Unplug the controller"
+msgstr "Desconnecteu el comandament"
+
+msgid "Hold Menu while plugging in"
+msgstr "Manteniu Menu premut mentre el connecteu"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Manteniu Menu premut mentre torneu a connectar el cable. El llum ha de quedar apagat. Si s'encén, desconnecteu-lo i torneu-ho a provar."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Premeu Menu + Assistant + A + Y alhora"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Premeu els quatre al mateix temps. No hi ha llum ni vibració que ho confirmi."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Desbloquejat. El comandament està a punt per flashejar."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Desbloquejat abans: el flashloader ja s'està executant."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "El comandament continua en mode normal. Desconnecteu-lo i repetiu els passos."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "S'està esperant el comandament desbloquejat..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Passeu un comandament Stadia al mode Bluetooth i després configureu-lo a Linux."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Necessiteu el comandament, un cable USB de dades i uns 10 minuts."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "El comandament ha de quedar connectat mentre s'escriu el microprogramari. El mode Bluetooth no es pot desfer amb aquesta eina."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Ja és en mode Bluetooth? Aneu directament a Emparella."

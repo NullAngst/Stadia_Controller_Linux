@@ -1,0 +1,512 @@
+# Norwegian Bokmal translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Norwegian Bokmal\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Ikke en Bluetooth-adresse: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "BlueZ (bluetoothctl) er ikke installert. Det trengs for sammenkobling."
+
+msgid "Pairing failed: {reason}"
+msgstr "Sammenkoblingen mislyktes: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "Kunne ikke merke kontrolleren som klarert: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Sammenkoblet, men tilkoblingen mislyktes: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "Kunne ikke glemme kontrolleren: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "Kontrolleren har ikke noe produsentgrensesnitt. Er dette en Stadia-kontroller?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Mangler tillatelse til å åpne kontrolleren. Installer udev-reglene på siden Forberedelse."
+
+msgid "Could not read the controller: {error}"
+msgstr "Kunne ikke lese kontrolleren: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "Fastvarefilen {name} mangler. Last den ned på siden Forberedelse."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "Fastvarefilen {name} stemmer ikke med den kjente hashen. Last den ned på nytt."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Dette verktøyet kjenner ikke denne kontrolleren (flash 0x{value:04X}). Ingenting ble skrevet."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "Flashloaderen avviste {what}: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "Flashloaderen sluttet å svare under {what}: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "Flashloaderen returnerte ingen data for 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "Flashloaderen dukket opp, men kunne ikke åpnes: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "Flashloaderen dukket ikke opp. Koble fra, og gjør opplåsingstrinnene på nytt."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Dette verktøyet kan ikke skrive dette fastvarebildet."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "Vibrasjonsdriveren hid-google-stadiaff er tilgjengelig."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "Vibrasjonsdriveren hid-google-stadiaff ble ikke funnet. Knapper og spaker virker likevel."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "Bluetooth-tjenesten kjører ikke. Start den for å koble sammen."
+
+msgid "No Bluetooth adapter found."
+msgstr "Fant ingen Bluetooth-adapter."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "Bluetooth-adapteren er av. Sammenkoblingen slår den på."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "Bluetooth er klar ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Dette verktøyet kjenner ikke denne kontrolleren (MCU 0x{value:08X}). Ingenting ble skrevet."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Ingen kontroller er koblet til. Koble den til for å teste tilgangen."
+
+msgid "Can open {device} at {path}"
+msgstr "Kan åpne {device} på {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "Mangler tillatelse til {path} ({device}). Installer udev-reglene."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "Den opplåste kontrolleren er ikke der lenger. Koble fra, og gjør opplåsingstrinnene på nytt."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "Kunne ikke åpne den opplåste kontrolleren: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "Kunne ikke sende flashloaderen: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "Kontrollere med et serienummer som starter med {prefix}, kan ikke flashes. Googles verktøy avviste dem også."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "libusb mangler, så USB-enheter kan ikke vises."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Mer enn én kontroller er koblet til. Koble fra alle unntatt én."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Fant ingen kontroller. Koble den til med en USB-datakabel."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "Kontrolleren er i en modus dette verktøyet ikke bruker ({device}). Koble den fra, og koble den til på vanlig måte."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "Kontrolleren er allerede låst opp. Koble den fra, og koble den til på vanlig måte for å sjekke den."
+
+msgid "The controller went away. Plug it in again."
+msgstr "Kontrolleren forsvant. Koble den til igjen."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Allerede i Bluetooth-modus, build {build}. Gå til Koble sammen."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "Batteriet er på {percent}%. Lad det først til minst 10%; fra tomt tar det opptil 30 minutter."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Klar. Gå videre for å låse opp kontrolleren."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Ingenting ble endret. Koble fra og begynn på nytt."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Ingenting ble endret. Koble fra, og gjør opplåsingstrinnene på nytt."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Ingenting ble skrevet til flash. Koble fra, og gjør opplåsingstrinnene på nytt."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "Skrivingen stoppet halvveis. Gjør opplåsingstrinnene på nytt, og flash igjen."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "Kontrolleren kom tilbake med build {build}. Kjør Sjekk, og prøv igjen."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Koble fra, hold Stadia i 10 sekunder, koble til, og trykk så på Sjekk."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "Kontrolleren kom ikke tilbake innen 15 sekunder."
+
+msgid "The build did not change."
+msgstr "Buildet ble ikke endret."
+
+msgid "Light"
+msgstr "Lyst"
+
+msgid "Dark"
+msgstr "Mørkt"
+
+msgid "Welcome"
+msgstr "Velkommen"
+
+msgid "Setup"
+msgstr "Forberedelse"
+
+msgid "Check"
+msgstr "Sjekk"
+
+msgid "Unlock"
+msgstr "Lås opp"
+
+msgid "Flash"
+msgstr "Flash"
+
+msgid "Done"
+msgstr "Ferdig"
+
+msgid "Pair"
+msgstr "Koble sammen"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Log"
+msgstr "Logg"
+
+msgid "Settings"
+msgstr "Innstillinger"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "Fastvaren skrives. Vent til det er ferdig."
+
+msgid "Still writing"
+msgstr "Skriver fortsatt"
+
+msgid "Run these commands"
+msgstr "Kjør disse kommandoene"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Fikk ikke administratorrettigheter her. Kjør disse kommandoene i en terminal, og trykk så på Sjekk igjen."
+
+msgid "Copy"
+msgstr "Kopier"
+
+msgid "Check the controller"
+msgstr "Sjekk kontrolleren"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Koble til kontrolleren på vanlig måte med en USB-datakabel, og trykk så på Sjekk kontroller."
+
+msgid "Serial"
+msgstr "Serienummer"
+
+msgid "Mode"
+msgstr "Modus"
+
+msgid "Firmware build"
+msgstr "Fastvarebuild"
+
+msgid "Battery"
+msgstr "Batteri"
+
+msgid "Firmware image"
+msgstr "Fastvarebilde"
+
+msgid "Check controller"
+msgstr "Sjekk kontroller"
+
+msgid "Go to Pair"
+msgstr "Gå til Koble sammen"
+
+msgid "Next"
+msgstr "Neste"
+
+msgid "Checking..."
+msgstr "Sjekker..."
+
+msgid "Bluetooth mode"
+msgstr "Bluetooth-modus"
+
+msgid "Wi-Fi mode"
+msgstr "Wi-Fi-modus"
+
+msgid "Early hardware (DVT)"
+msgstr "Tidlig maskinvare (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Butikkversjon (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Koble den nå sammen via Bluetooth, eller koble til en annen kontroller og flash den også."
+
+msgid "Flash another controller"
+msgstr "Flash en annen kontroller"
+
+msgid "Pair now"
+msgstr "Koble sammen nå"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Ingen kontroller er flashet i denne økten ennå."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Bluetooth-modus, build {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashet. Koble til kontrolleren på vanlig måte, og kjør Sjekk for å bekrefte buildet."
+
+msgid "Load flashloader"
+msgstr "Last inn flashloader"
+
+msgid "Detect chip"
+msgstr "Finn brikke"
+
+msgid "Erase"
+msgstr "Slett"
+
+msgid "Write"
+msgstr "Skriv"
+
+msgid "Restart"
+msgstr "Start på nytt"
+
+msgid "Confirm"
+msgstr "Bekreft"
+
+msgid "Write Bluetooth firmware"
+msgstr "Skriv Bluetooth-fastvare"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "IKKE KOBLE FRA KONTROLLEREN FØR DETTE ER FERDIG."
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Fastvarefiler mangler. Last dem ned på siden Forberedelse."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Kjør Sjekk først. (Innstillinger kan hoppe over det, på egen risiko.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "Kontrolleren er ikke låst opp ennå. Følg trinnene under Lås opp."
+
+msgid "Try again"
+msgstr "Prøv igjen"
+
+msgid "Log file: {path}"
+msgstr "Loggfil: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "Loggen holdes bare i minnet."
+
+msgid "Save..."
+msgstr "Lagre..."
+
+msgid "Save log"
+msgstr "Lagre logg"
+
+msgid "Pair over Bluetooth"
+msgstr "Koble sammen via Bluetooth"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Hold Y + Stadia i 2 sekunder"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "Lyset blinker oransje når kontrolleren er klar til sammenkobling. Trykk så på Søk."
+
+msgid "Scan"
+msgstr "Søk"
+
+msgid "Forget"
+msgstr "Glem"
+
+msgid "Scanning for 10 seconds..."
+msgstr "Søker i 10 sekunder..."
+
+msgid "Pairing..."
+msgstr "Kobler sammen..."
+
+msgid "Forgetting..."
+msgstr "Glemmer..."
+
+msgid "connected"
+msgstr "tilkoblet"
+
+msgid "paired"
+msgstr "sammenkoblet"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Fant ingen Stadia-kontroller. Sjekk at lyset blinker oransje, og søk igjen."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Sammenkoblet og tilkoblet. Lyset skal nå lyse fast hvitt."
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "Restart the app to apply the language."
+msgstr "Start appen på nytt for å bruke språket."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Choose..."
+msgstr "Velg..."
+
+msgid "Use default"
+msgstr "Bruk standard"
+
+msgid "Firmware folder"
+msgstr "Fastvaremappe"
+
+msgid "Skip the Check step"
+msgstr "Hopp over trinnet Sjekk"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Bare for en kontroller som ikke kan sjekkes. Bruker butikkbildet, og resultatet bekreftes ikke etter flashing."
+
+msgid "Version {version}"
+msgstr "Versjon {version}"
+
+msgid "Default: {path}"
+msgstr "Standard: {path}"
+
+msgid "Set up this computer"
+msgstr "Forbered denne datamaskinen"
+
+msgid "Firmware files"
+msgstr "Fastvarefiler"
+
+msgid "Download firmware"
+msgstr "Last ned fastvare"
+
+msgid "Device access rules"
+msgstr "Regler for enhetstilgang"
+
+msgid "Show rule text"
+msgstr "Vis regeltekst"
+
+msgid "Remove rules"
+msgstr "Fjern regler"
+
+msgid "Install rules"
+msgstr "Installer regler"
+
+msgid "Controller access"
+msgstr "Tilgang til kontrolleren"
+
+msgid "Rumble and Bluetooth"
+msgstr "Vibrasjon og Bluetooth"
+
+msgid "Check again"
+msgstr "Sjekk igjen"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "{count} av {total} fastvarefiler mangler eller er skadet."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Alle fastvarefiler er lastet ned og bekreftet."
+
+msgid "Downloading..."
+msgstr "Laster ned..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Noen filer kunne ikke lastes ned. Sjekk internettforbindelsen, eller velg en mappe med egne kopier i Innstillinger."
+
+msgid "Access rules are installed."
+msgstr "Tilgangsreglene er installert."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "Tilgangsreglene er installert, men utdaterte. Installer dem på nytt."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "Tilgangsreglene er ikke installert. Flashing trenger dem."
+
+msgid "Test input"
+msgstr "Test inndata"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Koble til kontrolleren med kabel eller trådløst, og trykk så på Start. Spill bruker de samme inndataene."
+
+msgid "Rumble"
+msgstr "Vibrasjon"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "Lost the controller: {reason}"
+msgstr "Mistet kontrolleren: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Fant ingen inndataenhet fra en Stadia-kontroller."
+
+msgid "Reading input."
+msgstr "Leser inndata."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "Leser inndata. Vibrasjon krever driveren hid-google-stadiaff."
+
+msgid "Unlock the controller"
+msgstr "Lås opp kontrolleren"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Hvis lyset slår seg på igjen, hold Stadia-knappen i 4 sekunder for å slå den av."
+
+msgid "Unplug the controller"
+msgstr "Koble fra kontrolleren"
+
+msgid "Hold Menu while plugging in"
+msgstr "Hold Menu mens du kobler til"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Hold Menu inne mens du setter kabelen inn igjen. Lyset skal være av. Hvis det slår seg på, koble fra og prøv igjen."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Trykk Menu + Assistant + A + Y samtidig"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Trykk alle fire på en gang. Det kommer ikke noe lys eller vibrasjon som bekrefter det."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Låst opp. Kontrolleren er klar til å flashes."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Låst opp tidligere: flashloaderen kjører allerede."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "Kontrolleren er fortsatt i vanlig modus. Koble den fra og gjenta trinnene."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "Venter på den opplåste kontrolleren..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Bytt en Stadia-kontroller til Bluetooth-modus, og sett den så opp i Linux."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Du trenger kontrolleren, en USB-datakabel og omtrent 10 minutter."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "Kontrolleren må være tilkoblet mens fastvaren skrives. Bluetooth-modus kan ikke angres med dette verktøyet."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Allerede i Bluetooth-modus? Gå rett til Koble sammen."

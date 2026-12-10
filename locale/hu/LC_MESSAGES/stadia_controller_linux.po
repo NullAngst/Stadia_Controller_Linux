@@ -1,0 +1,512 @@
+# Hungarian translation of Stadia Controller Linux.
+# Machine-made for this app, not reviewed by a native speaker. Corrections welcome as issues.
+msgid ""
+msgstr ""
+"Project-Id-Version: stadia_controller_linux\n"
+"Report-Msgid-Bugs-To: https://github.com/NullAngst/Stadia_Controller_Linux/issues\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: Machine translation, unreviewed\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Not a Bluetooth address: {mac}"
+msgstr "Nem Bluetooth-cím: {mac}"
+
+msgid "BlueZ (bluetoothctl) is not installed. Pairing needs it."
+msgstr "A BlueZ (bluetoothctl) nincs telepítve. A párosításhoz szükség van rá."
+
+msgid "Pairing failed: {reason}"
+msgstr "A párosítás sikertelen: {reason}"
+
+msgid "Trusting the controller failed: {reason}"
+msgstr "A kontroller megbízhatóvá tétele sikertelen: {reason}"
+
+msgid "Paired, but connecting failed: {reason}"
+msgstr "Párosítva, de a csatlakozás sikertelen: {reason}"
+
+msgid "Forgetting the controller failed: {reason}"
+msgstr "A kontroller elfelejtése sikertelen: {reason}"
+
+msgid "The controller has no vendor interface. Is this a Stadia controller?"
+msgstr "A kontrollernek nincs gyártói interfésze. Ez egy Stadia kontroller?"
+
+msgid "No permission to open the controller. Install the udev rules on the Setup page."
+msgstr "Nincs jogosultság a kontroller megnyitásához. Telepítse az udev-szabályokat az Előkészítés oldalon."
+
+msgid "Could not read the controller: {error}"
+msgstr "A kontroller nem olvasható: {error}"
+
+msgid "Firmware file {name} is missing. Download it on the Setup page."
+msgstr "A(z) {name} firmware-fájl hiányzik. Töltse le az Előkészítés oldalon."
+
+msgid "Firmware file {name} does not match its known hash. Download it again."
+msgstr "A(z) {name} firmware-fájl nem egyezik az ismert hash értékével. Töltse le újra."
+
+msgid "This controller is not one this tool knows (flash 0x{value:04X}). Nothing was written."
+msgstr "Ez az eszköz nem ismeri ezt a kontrollert (flash 0x{value:04X}). Semmi sem lett írva."
+
+msgid "The flashloader refused {what}: {status}"
+msgstr "A flashloader elutasította: {what}: {status}"
+
+msgid "The flashloader stopped answering during {what}: {error}"
+msgstr "A flashloader nem válaszolt ekkor: {what}: {error}"
+
+msgid "The flashloader returned no data for 0x{address:08X}."
+msgstr "A flashloader nem adott vissza adatot ehhez: 0x{address:08X}."
+
+msgid "The flashloader appeared but could not be opened: {error}"
+msgstr "A flashloader megjelent, de nem nyitható meg: {error}"
+
+msgid "The flashloader did not appear. Unplug, then do the unlock steps again."
+msgstr "A flashloader nem jelent meg. Húzza ki, majd ismételje meg a feloldás lépéseit."
+
+msgid "The firmware image is not one this tool can write."
+msgstr "Ez az eszköz nem tudja kiírni ezt a firmware-képfájlt."
+
+msgid "Rumble driver hid-google-stadiaff is available."
+msgstr "A hid-google-stadiaff rezgésillesztő elérhető."
+
+msgid "Rumble driver hid-google-stadiaff not found. Buttons and sticks still work."
+msgstr "A hid-google-stadiaff rezgésillesztő nem található. A gombok és a karok így is működnek."
+
+msgid "The bluetooth service is not running. Start it to pair."
+msgstr "A Bluetooth-szolgáltatás nem fut. Indítsa el a párosításhoz."
+
+msgid "No Bluetooth adapter found."
+msgstr "Nem található Bluetooth-adapter."
+
+msgid "Bluetooth adapter is off. Pairing turns it on."
+msgstr "A Bluetooth-adapter ki van kapcsolva. A párosítás bekapcsolja."
+
+msgid "Bluetooth is ready ({version})."
+msgstr "A Bluetooth készen áll ({version})."
+
+msgid "This controller is not one this tool knows (MCU 0x{value:08X}). Nothing was written."
+msgstr "Ez az eszköz nem ismeri ezt a kontrollert (MCU 0x{value:08X}). Semmi sem lett írva."
+
+msgid "No controller plugged in. Plug it in to test access."
+msgstr "Nincs csatlakoztatott kontroller. Csatlakoztassa a hozzáférés teszteléséhez."
+
+msgid "Can open {device} at {path}"
+msgstr "A(z) {device} megnyitható itt: {path}"
+
+msgid "No permission on {path} ({device}). Install the udev rules."
+msgstr "Nincs jogosultság ehhez: {path} ({device}). Telepítse az udev-szabályokat."
+
+msgid "The unlocked controller is not there anymore. Unplug and do the unlock steps again."
+msgstr "A feloldott kontroller már nincs ott. Húzza ki, majd ismételje meg a feloldás lépéseit."
+
+msgid "Could not open the unlocked controller: {error}"
+msgstr "A feloldott kontroller nem nyitható meg: {error}"
+
+msgid "Sending the flashloader failed: {error}"
+msgstr "A flashloader küldése sikertelen: {error}"
+
+msgid "Controllers with a serial starting {prefix} cannot be flashed. Google's tool refused them too."
+msgstr "A(z) {prefix} kezdetű sorozatszámú kontrollerek nem flashelhetők. A Google eszköze is elutasította őket."
+
+msgid "libusb is missing, so USB devices cannot be listed."
+msgstr "Hiányzik a libusb, így az USB-eszközök nem listázhatók."
+
+msgid "More than one controller is plugged in. Unplug all but one."
+msgstr "Több kontroller van csatlakoztatva. Egy kivételével húzza ki mindet."
+
+msgid "No controller found. Plug it in with a USB data cable."
+msgstr "Nem található kontroller. Csatlakoztassa USB-adatkábellel."
+
+msgid "The controller is in a mode this tool does not use ({device}). Unplug it and plug it in normally."
+msgstr "A kontroller olyan módban van, amelyet ez az eszköz nem használ ({device}). Húzza ki, majd csatlakoztassa a szokásos módon."
+
+msgid "The controller is already unlocked. Unplug it and plug it in normally to check it."
+msgstr "A kontroller már fel van oldva. Húzza ki, és csatlakoztassa a szokásos módon az ellenőrzéshez."
+
+msgid "The controller went away. Plug it in again."
+msgstr "A kontroller eltűnt. Csatlakoztassa újra."
+
+msgid "Already in Bluetooth mode, build {build}. Go to Pair."
+msgstr "Már Bluetooth módban van, build {build}. Lépjen a Párosítás oldalra."
+
+msgid "Battery is at {percent}%. Charge it to at least 10% first; from empty that takes up to 30 minutes."
+msgstr "Az akkumulátor töltöttsége {percent}%. Előbb töltse legalább 10%-ra; üres állapotból ez akár 30 percig tart."
+
+msgid "Ready. Go on to unlock the controller."
+msgstr "Kész. Folytassa a kontroller feloldásával."
+
+msgid "Nothing was changed. Unplug and start over."
+msgstr "Semmi sem változott. Húzza ki, és kezdje újra."
+
+msgid "Nothing was changed. Unplug, then redo the unlock steps."
+msgstr "Semmi sem változott. Húzza ki, majd ismételje meg a feloldás lépéseit."
+
+msgid "Nothing was written to flash. Unplug, then redo the unlock steps."
+msgstr "Semmi sem lett a flash memóriába írva. Húzza ki, majd ismételje meg a feloldás lépéseit."
+
+msgid "The write stopped partway. Redo the unlock steps and flash again."
+msgstr "Az írás félúton megszakadt. Ismételje meg a feloldás lépéseit, és flashelje újra."
+
+msgid "The controller came back on build {build}. Run Check, then try again."
+msgstr "A kontroller a(z) {build} builddel tért vissza. Futtassa az Ellenőrzést, majd próbálja újra."
+
+msgid "Unplug, hold Stadia for 10 seconds, plug in, then press Check."
+msgstr "Húzza ki, tartsa nyomva a Stadia gombot 10 másodpercig, csatlakoztassa, majd nyomja meg az Ellenőrzés gombot."
+
+msgid "The controller did not come back within 15 seconds."
+msgstr "A kontroller 15 másodpercen belül nem tért vissza."
+
+msgid "The build did not change."
+msgstr "A build nem változott."
+
+msgid "Light"
+msgstr "Világos"
+
+msgid "Dark"
+msgstr "Sötét"
+
+msgid "Welcome"
+msgstr "Üdvözlés"
+
+msgid "Setup"
+msgstr "Előkészítés"
+
+msgid "Check"
+msgstr "Ellenőrzés"
+
+msgid "Unlock"
+msgstr "Feloldás"
+
+msgid "Flash"
+msgstr "Flashelés"
+
+msgid "Done"
+msgstr "Kész"
+
+msgid "Pair"
+msgstr "Párosítás"
+
+msgid "Test"
+msgstr "Teszt"
+
+msgid "Log"
+msgstr "Napló"
+
+msgid "Settings"
+msgstr "Beállítások"
+
+msgid "Firmware is being written. Wait until it finishes."
+msgstr "A firmware írása folyamatban. Várja meg, amíg befejeződik."
+
+msgid "Still writing"
+msgstr "Írás folyamatban"
+
+msgid "Run these commands"
+msgstr "Futtassa ezeket a parancsokat"
+
+msgid "Could not get administrator rights here. Run these commands in a terminal, then press Check again."
+msgstr "Itt nem sikerült rendszergazdai jogot szerezni. Futtassa ezeket a parancsokat egy terminálban, majd nyomja meg az Újraellenőrzés gombot."
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Check the controller"
+msgstr "A kontroller ellenőrzése"
+
+msgid "Plug the controller in normally with a USB data cable, then press Check controller."
+msgstr "Csatlakoztassa a kontrollert a szokásos módon USB-adatkábellel, majd nyomja meg a Kontroller ellenőrzése gombot."
+
+msgid "Serial"
+msgstr "Sorozatszám"
+
+msgid "Mode"
+msgstr "Mód"
+
+msgid "Firmware build"
+msgstr "Firmware-build"
+
+msgid "Battery"
+msgstr "Akkumulátor"
+
+msgid "Firmware image"
+msgstr "Firmware-képfájl"
+
+msgid "Check controller"
+msgstr "Kontroller ellenőrzése"
+
+msgid "Go to Pair"
+msgstr "Ugrás a Párosításhoz"
+
+msgid "Next"
+msgstr "Tovább"
+
+msgid "Checking..."
+msgstr "Ellenőrzés..."
+
+msgid "Bluetooth mode"
+msgstr "Bluetooth mód"
+
+msgid "Wi-Fi mode"
+msgstr "Wi-Fi mód"
+
+msgid "Early hardware (DVT)"
+msgstr "Korai hardver (DVT)"
+
+msgid "Retail (PVT)"
+msgstr "Bolti változat (PVT)"
+
+msgid "Next, pair it over Bluetooth, or plug in another controller and flash that one too."
+msgstr "Most párosítsa Bluetooth-on, vagy csatlakoztasson egy másik kontrollert, és flashelje azt is."
+
+msgid "Flash another controller"
+msgstr "Másik kontroller flashelése"
+
+msgid "Pair now"
+msgstr "Párosítás most"
+
+msgid "No controller has been flashed in this session yet."
+msgstr "Ebben a munkamenetben még egy kontroller sem lett flashelve."
+
+msgid "Bluetooth mode, build {build}."
+msgstr "Bluetooth mód, build {build}."
+
+msgid "Flashed. Plug the controller in normally and run Check to confirm the build."
+msgstr "Flashelve. Csatlakoztassa a kontrollert a szokásos módon, és futtassa az Ellenőrzést a build megerősítéséhez."
+
+msgid "Load flashloader"
+msgstr "Flashloader betöltése"
+
+msgid "Detect chip"
+msgstr "Chip felismerése"
+
+msgid "Erase"
+msgstr "Törlés"
+
+msgid "Write"
+msgstr "Írás"
+
+msgid "Restart"
+msgstr "Újraindítás"
+
+msgid "Confirm"
+msgstr "Megerősítés"
+
+msgid "Write Bluetooth firmware"
+msgstr "Bluetooth-firmware írása"
+
+msgid "DO NOT UNPLUG THE CONTROLLER UNTIL THIS FINISHES."
+msgstr "NE HÚZZA KI A KONTROLLERT, AMÍG EZ BE NEM FEJEZŐDIK."
+
+msgid "Start"
+msgstr "Indítás"
+
+msgid "Firmware files are missing. Download them on the Setup page."
+msgstr "Hiányoznak firmware-fájlok. Töltse le őket az Előkészítés oldalon."
+
+msgid "Run Check first. (Settings can skip it, at your own risk.)"
+msgstr "Előbb futtassa az Ellenőrzést. (A Beállításokban kihagyható, saját felelősségre.)"
+
+msgid "The controller is not unlocked yet. Follow the Unlock steps."
+msgstr "A kontroller még nincs feloldva. Kövesse a Feloldás lépéseit."
+
+msgid "Try again"
+msgstr "Újrapróbálás"
+
+msgid "Log file: {path}"
+msgstr "Naplófájl: {path}"
+
+msgid "The log is kept in memory only."
+msgstr "A napló csak a memóriában van."
+
+msgid "Save..."
+msgstr "Mentés..."
+
+msgid "Save log"
+msgstr "Napló mentése"
+
+msgid "Pair over Bluetooth"
+msgstr "Párosítás Bluetooth-on"
+
+msgid "Hold Y + Stadia for 2 seconds"
+msgstr "Tartsa nyomva az Y + Stadia gombot 2 másodpercig"
+
+msgid "The light flashes orange when the controller is ready to pair. Then press Scan."
+msgstr "A fény narancssárgán villog, amikor a kontroller párosításra kész. Ezután nyomja meg a Keresés gombot."
+
+msgid "Scan"
+msgstr "Keresés"
+
+msgid "Forget"
+msgstr "Elfelejtés"
+
+msgid "Scanning for 10 seconds..."
+msgstr "Keresés 10 másodpercig..."
+
+msgid "Pairing..."
+msgstr "Párosítás..."
+
+msgid "Forgetting..."
+msgstr "Elfelejtés..."
+
+msgid "connected"
+msgstr "csatlakoztatva"
+
+msgid "paired"
+msgstr "párosítva"
+
+msgid "No Stadia controller found. Check that the light is flashing orange and scan again."
+msgstr "Nem található Stadia kontroller. Ellenőrizze, hogy a fény narancssárgán villog-e, és keressen újra."
+
+msgid "Paired and connected. The light should turn solid white."
+msgstr "Párosítva és csatlakoztatva. A fénynek folyamatosan fehéren kell világítania."
+
+msgid "Language"
+msgstr "Nyelv"
+
+msgid "Restart the app to apply the language."
+msgstr "Indítsa újra az alkalmazást a nyelv alkalmazásához."
+
+msgid "Theme"
+msgstr "Téma"
+
+msgid "Choose..."
+msgstr "Kiválasztás..."
+
+msgid "Use default"
+msgstr "Alapértelmezett használata"
+
+msgid "Firmware folder"
+msgstr "Firmware-mappa"
+
+msgid "Skip the Check step"
+msgstr "Az Ellenőrzés lépés kihagyása"
+
+msgid "Only for a controller that cannot be checked. Uses the retail image, and the result is not confirmed after flashing."
+msgstr "Csak olyan kontrollerhez, amely nem ellenőrizhető. A bolti képfájlt használja, és az eredményt flashelés után nem erősíti meg."
+
+msgid "Version {version}"
+msgstr "Verzió {version}"
+
+msgid "Default: {path}"
+msgstr "Alapértelmezett: {path}"
+
+msgid "Set up this computer"
+msgstr "A számítógép előkészítése"
+
+msgid "Firmware files"
+msgstr "Firmware-fájlok"
+
+msgid "Download firmware"
+msgstr "Firmware letöltése"
+
+msgid "Device access rules"
+msgstr "Eszközhozzáférési szabályok"
+
+msgid "Show rule text"
+msgstr "Szabályok szövegének megjelenítése"
+
+msgid "Remove rules"
+msgstr "Szabályok eltávolítása"
+
+msgid "Install rules"
+msgstr "Szabályok telepítése"
+
+msgid "Controller access"
+msgstr "Hozzáférés a kontrollerhez"
+
+msgid "Rumble and Bluetooth"
+msgstr "Rezgés és Bluetooth"
+
+msgid "Check again"
+msgstr "Újraellenőrzés"
+
+msgid "{count} of {total} firmware files are missing or damaged."
+msgstr "{total} firmware-fájlból {count} hiányzik vagy sérült."
+
+msgid "All firmware files are downloaded and verified."
+msgstr "Minden firmware-fájl letöltve és ellenőrizve."
+
+msgid "Downloading..."
+msgstr "Letöltés..."
+
+msgid "Some files could not be downloaded. Check the internet connection, or pick a folder of your own copies in Settings."
+msgstr "Néhány fájlt nem sikerült letölteni. Ellenőrizze az internetkapcsolatot, vagy válasszon a Beállításokban egy mappát a saját másolataival."
+
+msgid "Access rules are installed."
+msgstr "A hozzáférési szabályok telepítve vannak."
+
+msgid "Access rules are installed but out of date. Install them again."
+msgstr "A hozzáférési szabályok telepítve vannak, de elavultak. Telepítse őket újra."
+
+msgid "Access rules are not installed. Flashing needs them."
+msgstr "A hozzáférési szabályok nincsenek telepítve. A flasheléshez szükség van rájuk."
+
+msgid "Test input"
+msgstr "Bemenet tesztelése"
+
+msgid "Plug in or connect the controller, then press Start. Games use the same input."
+msgstr "Csatlakoztassa a kontrollert kábellel vagy vezeték nélkül, majd nyomja meg az Indítás gombot. A játékok ugyanezt a bemenetet használják."
+
+msgid "Rumble"
+msgstr "Rezgés"
+
+msgid "Stop"
+msgstr "Leállítás"
+
+msgid "Lost the controller: {reason}"
+msgstr "A kontroller elveszett: {reason}"
+
+msgid "No Stadia controller input device found."
+msgstr "Nem található Stadia kontroller bemeneti eszköz."
+
+msgid "Reading input."
+msgstr "Bemenet olvasása."
+
+msgid "Reading input. Rumble needs the hid-google-stadiaff driver."
+msgstr "Bemenet olvasása. A rezgéshez a hid-google-stadiaff illesztő kell."
+
+msgid "Unlock the controller"
+msgstr "A kontroller feloldása"
+
+msgid "If its light comes back on, hold the Stadia button for 4 seconds to turn it off."
+msgstr "Ha a fény újra kigyullad, tartsa nyomva a Stadia gombot 4 másodpercig a kikapcsoláshoz."
+
+msgid "Unplug the controller"
+msgstr "Húzza ki a kontrollert"
+
+msgid "Hold Menu while plugging in"
+msgstr "Tartsa nyomva a Menu gombot csatlakoztatás közben"
+
+msgid "Keep holding Menu as you plug the cable back in. The light should stay off. If it turns on, unplug and try again."
+msgstr "Tartsa nyomva a Menu gombot, miközben visszadugja a kábelt. A fénynek ki kell maradnia. Ha kigyullad, húzza ki, és próbálja újra."
+
+msgid "Press Menu + Assistant + A + Y together"
+msgstr "Nyomja meg egyszerre: Menu + Assistant + A + Y"
+
+msgid "Press all four at the same time. There is no light or rumble to confirm it."
+msgstr "Nyomja meg mind a négyet egyszerre. Semmilyen fény vagy rezgés nem jelzi."
+
+msgid "Unlocked. The controller is ready to flash."
+msgstr "Feloldva. A kontroller készen áll a flashelésre."
+
+msgid "Unlocked earlier: the flashloader is already running."
+msgstr "Korábban feloldva: a flashloader már fut."
+
+msgid "The controller is still in normal mode. Unplug it and repeat the steps."
+msgstr "A kontroller még normál módban van. Húzza ki, és ismételje meg a lépéseket."
+
+msgid "Waiting for the unlocked controller..."
+msgstr "Várakozás a feloldott kontrollerre..."
+
+msgid "Switch a Stadia controller to Bluetooth mode, then set it up on Linux."
+msgstr "Állítson át egy Stadia kontrollert Bluetooth módba, majd állítsa be Linuxon."
+
+msgid "You need the controller, a USB data cable, and about 10 minutes."
+msgstr "Szüksége lesz a kontrollerre, egy USB-adatkábelre és körülbelül 10 percre."
+
+msgid "The controller must stay plugged in while the firmware is written. Bluetooth mode cannot be undone with this tool."
+msgstr "A kontrollernek csatlakoztatva kell maradnia, amíg a firmware íródik. A Bluetooth mód ezzel az eszközzel nem vonható vissza."
+
+msgid "Already in Bluetooth mode? Skip ahead to Pair."
+msgstr "Már Bluetooth módban van? Ugorjon egyből a Párosításra."
